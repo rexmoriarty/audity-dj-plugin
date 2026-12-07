@@ -7,7 +7,7 @@ The talking DJ for the Audity music app, as a plugin for [AudioMuse-AI](https://
 - **[AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) 3.7.0 or later**, running and connected to your Navidrome, Jellyfin or Plex. Its own README covers installing it, most often with Docker Compose.
 - **AudioMuse-AI's port 8000 open on your home network**, as its compose file publishes it (`ports: - "8000:8000"` on the flask container), so your phone can reach it. Audity looks for it at your music server's address on that port. If it's on another machine or port, you type its address in Audity (below).
 - **Audity on your iPhone or iPad (iOS 27 or later), signed in to the same music server** AudioMuse-AI is connected to. The DJ uses the account Audity already signs in with; there's nothing more to sign in to.
-- **On the server:** about 2.4 GB of disk and 1 GB of memory once the voice is in, and the internet while it downloads (from github.com, pypi.org and download.pytorch.org).
+- **On the server:** about 2.9 GB of disk and 1.8 GB of memory once the voice is in, and the internet while it downloads (from github.com, pypi.org and download.pytorch.org).
 
 ## Install
 
@@ -19,7 +19,7 @@ The talking DJ for the Audity music app, as a plugin for [AudioMuse-AI](https://
 
 2. Under **Manage Plugins**, install **Audity DJ**, then tap **Apply now (restart)**.
 3. In Audity, open **Settings → Radio & Autoplay**. The DJ's switch shows there by itself once Audity finds the plugin. The first time, Audity asks to find devices on your local network: allow it, or it can't reach your server at home.
-4. Download the DJ's voice to your server, once: in Audity, tap **Download the Voice to Your Server** under the DJ's switch, or in AudioMuse-AI open **Audity DJ** in its menu and tap **Download the Voice**. Only an admin of your music server can start it from Audity (on Plex, the server's owner); anyone signed in to AudioMuse-AI as an admin can start it there. It downloads on the server, so your phone can close, and it takes 2.2 GB on disk once it's in. The DJ is ready when it's done, and its station shows first in Stations.
+4. Download the DJ's voice to your server, once: in Audity, tap **Download the Voice to Your Server** under the DJ's switch, or in AudioMuse-AI open **Audity DJ** in its menu and tap **Download the Voice**. Only an admin of your music server can start it from Audity (on Plex, the server's owner); anyone signed in to AudioMuse-AI as an admin can start it there. It downloads on the server, so your phone can close, and it takes about 2.9 GB on disk once it's in. The DJ is ready when it's done, and its station shows first in Stations.
 
 New versions show under **Manage Plugins**, and updating keeps the downloaded voice. What each version changed is under **Updating** at the end of this page.
 
@@ -44,21 +44,22 @@ Audity says why on the DJ's pages, in Settings → Radio & Autoplay. By what it 
 
 ## What it does
 
-The plugin is what runs inside AudioMuse-AI: the app's sign-in, what the DJ remembers in AudioMuse-AI's database, AudioMuse-AI's analysis and searches, and this page. The DJ itself, its voice, the request reader and the artists' facts, is Audity's DJ engine: a program of its own that the plugin downloads, starts and talks to on your server only (since 1.9.0).
+The plugin is what runs inside AudioMuse-AI: the app's sign-in, what the DJ remembers in AudioMuse-AI's database, AudioMuse-AI's analysis and searches, and this page. The DJ itself, its voice, its hearing of what you say, the request reader and the artists' facts, is Audity's DJ engine: a program of its own that the plugin downloads, starts and talks to on your server only (since 1.9.0).
 
 - **Says the DJ's lines from Theo's bank:** about 10,600 sentences made ahead with Qwen3-TTS (Apache-2.0), each a clip, so most lines are ready at once. Only what the bank can't have, the names of songs, artists and albums most of all, is said on your server's processor by [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (Kyutai; code MIT, weights CC-BY-4.0) in Theo's voice, in about a second. A line waits a few seconds at most for its names, then goes without them, so the DJ never waits.
 - **Reads what you ask the DJ, on your server,** for the Audity builds that send it (since 1.8.0): your words against your own library (play something, starting with a song, no more or less of something, more like this, something different, your most played, new releases, deep cuts, throwbacks), with no language model on the server or the phone. A mood that names nothing ("something chill for a rainy night") also goes to AudioMuse-AI's own text search, where CLAP is on in its settings and your library has been analyzed with it. The next songs' names are said ahead, so the DJ's lines come back at once. Since 1.10.0, a request names what it names, whole (a song by its exact title, an album, an artist), says where it goes (now, after the song on, or into your queue), and is read for what it asks beside the names: what the music is for, your own listening, an artist's newest, first or best, the song on, a question about it, and names misheard. Since 1.11.0, a name misspelled or misheard is the one in your library it's closest to, an artist, an album, a song or a genre, with what's spelled right first; and since 1.10.1, a kind of music asked for in the plural is your genre of it.
+- **Hears what you say to the DJ, on your server** (since 1.14.0, for Audity from build 28 on): Audity sends what its mic heard to your server, where [Whisper](https://github.com/openai/whisper) (OpenAI, MIT; its small English model, run by faster-whisper on CTranslate2) hears it, with your most played artists' names, so a request is heard the same from every iPhone, iPad and Mac, and your library's names as you say them. It takes one to three seconds on a processor. Where Whisper isn't in yet, Audity hears on the device as before.
 - **Theo** was designed from a written description, so his isn't a real person's voice. His bank is the DJ's only voice.
 - **Remembers what the DJ said and played** for each account, so the DJ on one device knows what another played this week.
-- **Works with your server's internet down,** once it's installed: the voice, the names, your requests, the artists' facts and what it remembers are all on your server. Only installing, downloading the voice and updating need the internet.
+- **Works with your server's internet down,** once it's installed: the voice, the names, what you say and ask, the artists' facts and what it remembers are all on your server. Only installing, downloading the voice and updating need the internet.
 - **Keeps the last 150 lines it made**, so a line said before comes back at once.
 - **Finds songs that sound alike** from AudioMuse-AI's analysis, in the library of the server the app signed in to.
 
 ## What it takes
 
-- **Disk:** about 2.4 GB once the voice is downloaded, the artists' facts 0.5 GB of it.
-- **Memory:** about 1 GB. Once it's downloaded, the voice stays loaded, so the DJ is ready the moment you start it.
-- **Processor:** 1 thread while it speaks. A line of the bank's sentences alone is ready at once; one with a name in about a second on a desktop processor.
+- **Disk:** about 2.9 GB once the voice is downloaded, the artists' facts and Whisper about 0.5 GB of it each.
+- **Memory:** about 1.8 GB, Whisper 0.8 GB of it. Once they're downloaded, the voice and Whisper stay loaded, so the DJ is ready the moment you start it.
+- **Processor:** 1 thread while it speaks, and half its threads, 4 at most, while it hears what you say. A line of the bank's sentences alone is ready at once; one with a name in about a second on a desktop processor.
 
 ## Sign-in and privacy
 
@@ -70,7 +71,8 @@ The plugin is what runs inside AudioMuse-AI: the app's sign-in, what the DJ reme
   - also there, since 1.8.4 and only for Audity builds that send them: the bank sentences each account has heard, and when, up to 200,000 an account;
   - in the plugin's folder: the last 150 lines, as sound;
 - **Looked up on your server:** your library's artists in the artists' facts, the MusicBrainz recording IDs your songs' tags carry (whether a song is a cover or from a soundtrack), and each song's pace, key, energy and moods in AudioMuse-AI's own analysis of your music.
-- **Nothing is sent anywhere else.** The DJ engine comes down when the plugin first starts (63 KB, checked against its SHA-256). The voice's download comes only when an admin starts it: PyTorch for processors, Pocket TTS and the Python packages it needs, all at fixed versions, and the weights, the bank and the artists' facts from this repository's releases (Hugging Face only if GitHub can't be reached), each file checked against its SHA-256.
+- **What you say to the DJ** (since 1.14.0) comes from Audity to your server only, and is heard there. The sound isn't kept, and the log notes only how long it was and how long it took to hear.
+- **Nothing is sent anywhere else.** The DJ engine comes down when the plugin first starts (65 KB, checked against its SHA-256). The voice's download comes only when an admin starts it: PyTorch for processors, Pocket TTS, Whisper's runtime and the Python packages they need, all at fixed versions, and the weights, the bank, the artists' facts and Whisper from this repository's releases (Hugging Face only if GitHub can't be reached), each file checked against its SHA-256.
 
 ## Settings
 
@@ -97,11 +99,13 @@ The first is nginx and the second is Caddy, with `audiomuse` standing for AudioM
 
 ## Downloads and Hugging Face
 
-**No Hugging Face account is needed.** The files come from this repository's own releases: [audity-dj-engine-1.12.0](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/audity-dj-engine-1.12.0), the DJ itself; [pocket-tts-1](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/pocket-tts-1), [Pocket TTS](https://github.com/kyutai-labs/pocket-tts)'s English weights and tokenizer by [Kyutai](https://kyutai.org), unchanged, under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); [bank-theo-qwen-3](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/bank-theo-qwen-3), Theo's bank; and [artist-facts-2](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/artist-facts-2), the artists' facts, made from [MusicBrainz](https://musicbrainz.org)'s data under [CC0](https://musicbrainz.org/doc/About/Data_License).
+**No Hugging Face account is needed.** The files come from this repository's own releases: [audity-dj-engine-1.13.0](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/audity-dj-engine-1.13.0), the DJ itself; [pocket-tts-1](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/pocket-tts-1), [Pocket TTS](https://github.com/kyutai-labs/pocket-tts)'s English weights and tokenizer by [Kyutai](https://kyutai.org), unchanged, under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); [bank-theo-qwen-3](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/bank-theo-qwen-3), Theo's bank; and [artist-facts-2](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/artist-facts-2), the artists' facts, made from [MusicBrainz](https://musicbrainz.org)'s data under [CC0](https://musicbrainz.org/doc/About/Data_License); and [whisper-small-en-1](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/whisper-small-en-1), [Whisper](https://github.com/openai/whisper) small.en by OpenAI, converted for CTranslate2 in 8 bits, under the MIT License.
 
 **If the download ever asks for a Hugging Face token,** GitHub couldn't be reached, so it went to Hugging Face, where Kyutai's weights are free but only for an account that has accepted their terms. Make a free account at huggingface.co, accept the terms on [kyutai/pocket-tts](https://huggingface.co/kyutai/pocket-tts), create a **Read** token under Settings → Access Tokens, paste it in the box on the plugin's page, and tap **Download the Voice** again. The token is used for that download only and isn't kept.
 
 ## Updating
+
+**Updating from 1.13.0:** tap **Update the Voice** on the plugin's page once (about 315 MB). It brings Whisper, OpenAI's speech recognition, with its small English model and the packages that run it, so what you say to the DJ in Audity is heard on your server, the same from every device, and your library's names as you say them; the DJ engine updates itself (65 KB). It takes about 0.5 GB more on disk and 0.8 GB more memory, and a request one to three seconds to hear. Audity uses it from build 28 on; earlier builds, and any before Whisper is in, hear on the device as before. The voice, the bank, the artists' facts and everything the DJ remembers stay as they are.
 
 **Updating from 1.12.0:** tap **Update the Voice** on the plugin's page once (230 MB). It brings new artist facts for the DJ to tell: who's in a band whose lineup never changed, the city an artist comes from, the label an album came out on, and whether a song is a cover, with the year its original came out, or from a soundtrack. The old facts are removed once the new ones are in, and the DJ engine updates itself (63 KB). The voice, the bank and everything the DJ remembers stay as they are. Audity's DJ starts telling these with its next bank of lines.
 
@@ -131,4 +135,4 @@ The first is nginx and the second is Caddy, with `audiomuse` standing for AudioM
 
 ## License
 
-The plugin's code, in this repository's `audity_dj-*.zip` from 1.9.0 on, is under the GNU Affero General Public License v3.0 (`LICENSE`), as AudioMuse-AI is. Audity's DJ engine, which the plugin downloads from this repository's releases and runs as a program of its own, isn't part of it: it's Audity's, under its own terms (`LICENSE.txt` in its release), and it credits Pocket TTS, Qwen3-TTS and MusicBrainz in its `NOTICE.txt`.
+The plugin's code, in this repository's `audity_dj-*.zip` from 1.9.0 on, is under the GNU Affero General Public License v3.0 (`LICENSE`), as AudioMuse-AI is. Audity's DJ engine, which the plugin downloads from this repository's releases and runs as a program of its own, isn't part of it: it's Audity's, under its own terms (`LICENSE.txt` in its release), and it credits Pocket TTS, Qwen3-TTS, MusicBrainz and Whisper with the packages that run it in its `NOTICE.txt`.

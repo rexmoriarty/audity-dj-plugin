@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.14.0",
+      "min_core_version": "3.7.0",
+      "changelog": "The DJ hears what you say to it here on your server, with Whisper (OpenAI's speech recognition, its small English model), so a request is heard the same from every iPhone, iPad and Mac, and your library's names are heard as you say them. Press Update the Voice on the plugin's page once: about 315 MB comes down (Whisper and its packages), it takes about 0.5 GB more on disk and about 0.8 GB more memory, and a request takes one to three seconds to hear on a processor. Audity uses it from build 28 on; earlier builds hear on the phone as before.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.14.0.zip",
+      "checksum": "a6b92646bfda9a2a8ad136e187cd7b3b"
+    },
+    {
       "version": "1.13.0",
       "min_core_version": "3.7.0",
       "changelog": "New artist facts for the DJ to tell: who's in a band whose lineup never changed, the city an artist comes from, the label an album came out on, and whether a song is a cover (and when the original came out) or from a soundtrack. Press Update the Voice on the plugin's page once: it downloads the new facts, about 230 MB, and removes the old ones. The DJ starts telling them with its next bank of lines.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.13.0.zip",
-      "checksum": "40b6a1fd0b31cf5800a2721f750f938a"
+      "imageUrl": ""
     },
     {
       "version": "1.12.0",
