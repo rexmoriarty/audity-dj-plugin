@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.15.0",
+      "min_core_version": "3.7.0",
+      "changelog": "Requests read better: an artist asked for alone (\"Michael Jackson\") plays only that artist in Audity from build 35 on, set after set, until you ask for something else (earlier builds, about half theirs as before), while \"Michael Jackson and similar\", \"artists like Prince\" or \"Steely Dan radio\" brings in others like them. Names written with symbols or numbers for letters (P!nk, Ke$ha, deadmau5), letters said one by one (INXS, U2, R.E.M.), letters like \u00d8, and a name a letter off from an ordinary word (The Weeknd) are found in your whole library. Nothing to download: the plugin fetches its new engine (about 65 KB) by itself.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.15.0.zip",
+      "checksum": "ad38184d13ad204d968ba465b5d2eda4"
+    },
+    {
       "version": "1.14.0",
       "min_core_version": "3.7.0",
       "changelog": "The DJ hears what you say to it here on your server, with Whisper (OpenAI's speech recognition, its small English model), so a request is heard the same from every iPhone, iPad and Mac, and your library's names are heard as you say them. Press Update the Voice on the plugin's page once: about 315 MB comes down (Whisper and its packages), it takes about 0.5 GB more on disk and about 0.8 GB more memory, and a request takes one to three seconds to hear on a processor. Audity uses it from build 28 on; earlier builds hear on the phone as before.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.14.0.zip",
-      "checksum": "a6b92646bfda9a2a8ad136e187cd7b3b"
+      "imageUrl": ""
     },
     {
       "version": "1.13.0",
