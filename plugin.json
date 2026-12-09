@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.17.0",
+      "min_core_version": "3.7.0",
+      "changelog": "Theo's lines are chosen here on your server now, not on your phone: Audity sends what's playing and next, and the DJ engine picks each line's sentences from the bank on this server, the way the app did. The iPhone no longer downloads or reads the bank's 243,805 sentences (57 MB), so the DJ starts sooner and takes far less of the phone's memory. What Theo has said to you is kept here too, so he doesn't repeat himself from one of your devices to the next. Needs Audity from the build after 40; earlier builds work as before. The DJ engine updates itself to audity-dj-engine-1.16.0 (126 KB), which reads the bank's sentences once into an index beside it (about 82 MB, a few seconds). If you haven't yet, tap Update the Voice for 1.16.0's bank.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.17.0.zip",
+      "checksum": "5780c6267a0943aa3688f90ec839a11f"
+    },
+    {
       "version": "1.16.0",
       "min_core_version": "3.7.0",
       "changelog": "Theo's new bank: 243,805 sentences, up from 10,647, so the DJ has a line of its own for far more moments: every genre and era, a genre from an era (\"some rock from the late fifties\"), going from one genre or era to the next and coming back to one, and more about the artists (where they're from, when they formed, their labels, covers, birthdays). Tap Update the Voice once on the plugin's page: about 8.3 GB comes down in five parts, each opened as it arrives, and the bank before keeps talking until it's all in. It needs about 10.4 GB free while it updates, and about 10.9 GB on disk in all after. The DJ engine updates itself to audity-dj-engine-1.15.0 (69 KB), which keeps a bank this size on disk, so it takes no more memory.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.16.0.zip",
-      "checksum": "e9c7c94464fee7e1b367d3ee16774d2e"
+      "imageUrl": ""
     },
     {
       "version": "1.15.0",
