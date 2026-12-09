@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.17.1",
+      "min_core_version": "3.7.0",
+      "changelog": "When you ask for an artist, a genre or a mood, Theo no longer opens with \"Sure, here it is.\", which is said of one song, before going on \"First up, \u00e2\u20ac\u00a6\"; those openers are kept for a song or an album you ask for by name. The DJ engine updates itself to audity-dj-engine-1.16.1 (126 KB). Everything else is as in 1.17.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.17.1.zip",
+      "checksum": "dc02ecebca91c7101e5aca9e823d56b1"
+    },
+    {
       "version": "1.17.0",
       "min_core_version": "3.7.0",
       "changelog": "Theo's lines are chosen here on your server now, not on your phone: Audity sends what's playing and next, and the DJ engine picks each line's sentences from the bank on this server, the way the app did. The iPhone no longer downloads or reads the bank's 243,805 sentences (57 MB), so the DJ starts sooner and takes far less of the phone's memory. What Theo has said to you is kept here too, so he doesn't repeat himself from one of your devices to the next. Needs Audity from the build after 40; earlier builds work as before. The DJ engine updates itself to audity-dj-engine-1.16.0 (126 KB), which reads the bank's sentences once into an index beside it (about 82 MB, a few seconds). If you haven't yet, tap Update the Voice for 1.16.0's bank.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.17.0.zip",
-      "checksum": "5780c6267a0943aa3688f90ec839a11f"
+      "imageUrl": ""
     },
     {
       "version": "1.16.0",
