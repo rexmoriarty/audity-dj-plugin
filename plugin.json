@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.16.0",
+      "min_core_version": "3.7.0",
+      "changelog": "Theo's new bank: 243,805 sentences, up from 10,647, so the DJ has a line of its own for far more moments: every genre and era, a genre from an era (\"some rock from the late fifties\"), going from one genre or era to the next and coming back to one, and more about the artists (where they're from, when they formed, their labels, covers, birthdays). Tap Update the Voice once on the plugin's page: about 8.3 GB comes down in five parts, each opened as it arrives, and the bank before keeps talking until it's all in. It needs about 10.4 GB free while it updates, and about 10.9 GB on disk in all after. The DJ engine updates itself to audity-dj-engine-1.15.0 (69 KB), which keeps a bank this size on disk, so it takes no more memory.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.16.0.zip",
+      "checksum": "e9c7c94464fee7e1b367d3ee16774d2e"
+    },
+    {
       "version": "1.15.0",
       "min_core_version": "3.7.0",
-      "changelog": "Requests read better: an artist asked for alone (\"Michael Jackson\") plays only that artist in Audity from build 35 on, set after set, until you ask for something else (earlier builds, about half theirs as before), while \"Michael Jackson and similar\", \"artists like Prince\" or \"Steely Dan radio\" brings in others like them. Names written with symbols or numbers for letters (P!nk, Ke$ha, deadmau5), letters said one by one (INXS, U2, R.E.M.), letters like \u00d8, and a name a letter off from an ordinary word (The Weeknd) are found in your whole library. Nothing to download: the plugin fetches its new engine (about 65 KB) by itself.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.15.0.zip",
-      "checksum": "ad38184d13ad204d968ba465b5d2eda4"
+      "changelog": "Requests read better: an artist asked for alone (\"Michael Jackson\") plays only that artist in Audity from build 35 on, set after set, until you ask for something else (earlier builds, about half theirs as before), while \"Michael Jackson and similar\", \"artists like Prince\" or \"Steely Dan radio\" brings in others like them. Names written with symbols or numbers for letters (P!nk, Ke$ha, deadmau5), letters said one by one (INXS, U2, R.E.M.), letters like \u00c3\u02dc, and a name a letter off from an ordinary word (The Weeknd) are found in your whole library. Nothing to download: the plugin fetches its new engine (about 65 KB) by itself.",
+      "imageUrl": ""
     },
     {
       "version": "1.14.0",
@@ -85,7 +91,7 @@
     {
       "version": "1.8.4",
       "min_core_version": "3.7.0",
-      "changelog": "What you ask for is read, whatever kind it is: decades and years however they're said or written (\"\u201980s\", \"eighties\", \"early 90s\", \"1975 to 1983\"), genres however they're spelled, artists, albums and songs by name, moods, and the app's own suggestions, each said back as you said it. A name, a year or a genre that isn't in your library is said to be missing, where before AudioMuse-AI's sound search played something else. The newest request replaces the one before unless it says to build on it. Nothing to download again. For release 2's bigger bank, ready ahead: the server can keep which sentences each account has heard; the bank's sentences are sent to Audity compressed; and a bank past 2 GB comes down in parts.",
+      "changelog": "What you ask for is read, whatever kind it is: decades and years however they're said or written (\"\u00e2\u20ac\u212280s\", \"eighties\", \"early 90s\", \"1975 to 1983\"), genres however they're spelled, artists, albums and songs by name, moods, and the app's own suggestions, each said back as you said it. A name, a year or a genre that isn't in your library is said to be missing, where before AudioMuse-AI's sound search played something else. The newest request replaces the one before unless it says to build on it. Nothing to download again. For release 2's bigger bank, ready ahead: the server can keep which sentences each account has heard; the bank's sentences are sent to Audity compressed; and a bank past 2 GB comes down in parts.",
       "imageUrl": ""
     },
     {
@@ -157,7 +163,7 @@
     {
       "version": "1.3.1",
       "min_core_version": "3.7.0",
-      "changelog": "The plugin's page works again: in 1.3.0 a mistake in its script left it showing \u2026 with no way to download the voice. The page also fills in at once, not after several seconds, and no longer keeps the server busy while it's open.",
+      "changelog": "The plugin's page works again: in 1.3.0 a mistake in its script left it showing \u00e2\u20ac\u00a6 with no way to download the voice. The page also fills in at once, not after several seconds, and no longer keeps the server busy while it's open.",
       "imageUrl": ""
     },
     {
