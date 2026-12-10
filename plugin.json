@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.17.2",
+      "min_core_version": "3.7.0",
+      "changelog": "Theo's lines vary more. A set's first line says what the set is and how it sounds, and never starts with \"Okay\" or \"So\". About half the lines after it say why the set is playing, where nearly every one did, so more of them go straight to how it sounds, something about the song, or the song alone. A line rarely starts with the same word as one of the last few. \"From X to Y\" is said only between different kinds of music, never from soundtracks to film scores. The DJ engine updates itself to audity-dj-engine-1.16.2 (127 KB). Everything else is as in 1.17.1.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.17.2.zip",
+      "checksum": "bbc6171973961fd7f517f4ccaa721e5c"
+    },
+    {
       "version": "1.17.1",
       "min_core_version": "3.7.0",
       "changelog": "When you ask for an artist, a genre or a mood, Theo no longer opens with \"Sure, here it is.\", which is said of one song, before going on \"First up, \u00e2\u20ac\u00a6\"; those openers are kept for a song or an album you ask for by name. The DJ engine updates itself to audity-dj-engine-1.16.1 (126 KB). Everything else is as in 1.17.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.17.1.zip",
-      "checksum": "dc02ecebca91c7101e5aca9e823d56b1"
+      "imageUrl": ""
     },
     {
       "version": "1.17.0",
