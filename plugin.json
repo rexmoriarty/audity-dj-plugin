@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.19.0",
+      "min_core_version": "3.7.0",
+      "changelog": "Ask by what your tags say, and tell the DJ what to do. Songs by their length (\"songs under three minutes\", \"something long\"), their tempo, who made them (\"produced by Quincy Jones\", \"written by Carole King\", \"featuring Drake\", \"with Tom Scott on saxophone\"), live, acoustic or remixed versions, your stars (\"my five star songs\"), or an instrument your credits name (\"70s songs with a saxophone\"). \"Movie soundtracks from the 80s\" plays the eighties' soundtracks whose albums say they're from films, or your other soundtracks of the eighties where there aren't enough; a name your tags don't credit says so rather than playing something else. \"No live versions\", \"nothing over six minutes\" and \"keep it clean\" leave those out. \"Skip\", \"go back\", \"start this over\", \"pause\", \"talk less\", \"add this to my favorites\", \"rate this four stars\", \"don't play this again\" and \"turn off the DJ\" are done, alone or beside music asked (\"play some hip hop and talk less\"). \"Rumours and Aja\" plays both albums, \"Steely Dan, but not Aja\" leaves the album out, \"nothing before 1975\" plays from 1975 on, and \"my top songs this year\" plays what you played this year. An artist you asked for is named once while the DJ stays with them, then their songs. All of this needs Audity build 46 or later; earlier builds don't understand these requests. The DJ engine updates itself to audity-dj-engine-1.18.0 (153 KB).",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.19.0.zip",
+      "checksum": "8f3fc52003c20ff2e69b7ee08e0da748"
+    },
+    {
       "version": "1.18.0",
       "min_core_version": "3.7.0",
       "changelog": "Theo varies more, and reads more of what you ask. An answer to a request starts with a yes and hands the music over naming the artist you asked for (\"You got it. Here's Steely Dan\u2026 The Last Mall.\"), never \"On it.\" or \"Done.\", and it's put together a few ways, the one least like the last chosen. A set's songs are handed over in many more ways than \"First up\", \"Starting with\" and \"Here's\", and a month, count or place Theo has told you today is much less likely again, of any song. The switch button's line says what it switches to and why, and often something about its first song. \"Okay, cueing it up.\" is said only of music queued or played later. A name that ends with its own stop isn't given a second one (\"by The Notorious B.I.G.\"). Requests read more: \"movie hits from the 80s\" plays your soundtracks' hits of the eighties, what \"movie\" means found from your own tags; \"something I like\" is your favorites, and \"something I haven't played\" and \"something new\" the ones you've barely played; \"some recently played\", \"my recent plays\" and \"what I've been into lately\" are your most played lately; and \"newly added\", \"underrated\", \"my liked songs\", \"top rated\", \"blast from the past\" and \"unplayed\" are read too. With Audity from the build after 45: what you played then (\"music I heard last October\", \"this month\", \"on December 3rd\"); several things asked at once, each in its turn (\"play Big Poppa, then add Juicy to the queue, lastly switch to something jazzy\"); and answers that now and then say something true of the song from your history, counted as it is now (\"This next one is in your top three this month.\"). Earlier builds work as before. The DJ engine updates itself to audity-dj-engine-1.17.0 (143 KB). It makes the bank's index of sentences once more (about 80 MB, a few seconds) and removes the one it had.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.18.0.zip",
-      "checksum": "de4d2e7e2aef9cb325e376ebc79e1cfa"
+      "imageUrl": ""
     },
     {
       "version": "1.17.2",
