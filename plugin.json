@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.20.0",
+      "min_core_version": "3.7.0",
+      "changelog": "Names in Theo's own voice, more of his lines, and livelier hellos. The names and titles in Theo's lines are now said by a voice trained on his (Pocket TTS taught by the voice that made his lines), in place of Pocket TTS's own: nearer his pitch and sound, and more names said right, among them names in capitals said as words (CHVRCHES, STRFKR, MSTRKRFT), SZA and Laufey, and classical titles' catalog numbers and movements. 2,720 more of Theo's lines are in, and 1,014 hellos and openings (\"Hey, it's Theo, your DJ.\") are said again, livelier. A server that has the voice downloads only what's new, about 397 MB, not the whole voice again: Update the Voice on this plugin's page or in Audity. The app no longer loses touch with the DJ for a few seconds while a newly downloaded voice is readied. The DJ engine updates itself to audity-dj-engine-1.19.0 (153 KB).",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.20.0.zip",
+      "checksum": "2ee3310538dd7b771ce5cb1a623e0475"
+    },
+    {
       "version": "1.19.0",
       "min_core_version": "3.7.0",
       "changelog": "Ask by what your tags say, and tell the DJ what to do. Songs by their length (\"songs under three minutes\", \"something long\"), their tempo, who made them (\"produced by Quincy Jones\", \"written by Carole King\", \"featuring Drake\", \"with Tom Scott on saxophone\"), live, acoustic or remixed versions, your stars (\"my five star songs\"), or an instrument your credits name (\"70s songs with a saxophone\"). \"Movie soundtracks from the 80s\" plays the eighties' soundtracks whose albums say they're from films, or your other soundtracks of the eighties where there aren't enough; a name your tags don't credit says so rather than playing something else. \"No live versions\", \"nothing over six minutes\" and \"keep it clean\" leave those out. \"Skip\", \"go back\", \"start this over\", \"pause\", \"talk less\", \"add this to my favorites\", \"rate this four stars\", \"don't play this again\" and \"turn off the DJ\" are done, alone or beside music asked (\"play some hip hop and talk less\"). \"Rumours and Aja\" plays both albums, \"Steely Dan, but not Aja\" leaves the album out, \"nothing before 1975\" plays from 1975 on, and \"my top songs this year\" plays what you played this year. An artist you asked for is named once while the DJ stays with them, then their songs. All of this needs Audity build 46 or later; earlier builds don't understand these requests. The DJ engine updates itself to audity-dj-engine-1.18.0 (153 KB).",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.19.0.zip",
-      "checksum": "8f3fc52003c20ff2e69b7ee08e0da748"
+      "imageUrl": ""
     },
     {
       "version": "1.18.0",
