@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.23.0",
+      "min_core_version": "3.7.0",
+      "changelog": "Asks read more ways, and Theo tells a song's days. Which part of an artist's career you ask for: \"their early stuff\", \"early Radiohead\", \"late Steely Dan\" or \"Taylor Swift's newer songs\" plays the years of their first or last albums in your library, not any of theirs; said of the artist playing, \"older\" and \"newer\" are still before or after the song on. What the music's for, however it's said: \"songs for when it's raining\", \"music for working out\", \"something to fall asleep to\" and \"music for a cold winter night\" are read as how they should feel, so they play by it without CLAP too. \"Play this whole album\" plays the album of the song on. A song's days are facts Theo weighs far above the rest on their day, in answers and set lines alike: its album came out this day years ago (\"Here's Badfinger\u2026 Baby Blue. Fifty-five years old today.\"), or this week, and its artist's birthday, or born or formed on this day. Once told, a day is far less likely again that day, so it's never said every time the song plays. That a song is your most played by its artist is said after its name, by her, him or them (\"It's your top song by her.\"). What Theo says of a song you ask for comes after its name, in words that point back to it (\"Here's Fleetwood Mac\u2026 Dreams. That makes three plays of this one this week.\"), not before it as \"this one\" or \"this next one\". Who made it, when its album came out and when its artist began come from the artists' facts on your server where Audity doesn't send them. The DJ engine updates itself to audity-dj-engine-1.21.0 (161 KB).",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.23.0.zip",
+      "checksum": "dc2c32daa64807cf6c549e9ba2c9f6ae"
+    },
+    {
       "version": "1.22.0",
       "min_core_version": "3.7.0",
       "changelog": "Clearer names. The names and titles in Theo's lines are said through a decoder retrained for his name voice, in place of Pocket TTS's own, so they keep the crisp top end of the sentences around them instead of sounding muffled next to them. A server that has the voice downloads only what's new, about 439 MB: Update the Voice on this plugin's page or in Audity. The DJ engine stays audity-dj-engine-1.20.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.22.0.zip",
-      "checksum": "8c0e0c330d57cae6ed25af0316d2c104"
+      "imageUrl": ""
     },
     {
       "version": "1.21.0",
