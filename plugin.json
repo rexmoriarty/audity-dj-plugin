@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.21.0",
+      "min_core_version": "3.7.0",
+      "changelog": "Two fixes. Music asked for as a journey (\"start with disco, move on to funk, and finish with some rock\") is read as its parts in turn, and with Audity's next build each part plays in its turn. A score whose tag doesn't say what it's from is said as a soundtrack, a film score only where the tag says film or movie. The DJ engine updates itself to audity-dj-engine-1.20.0 (154 KB).",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.21.0.zip",
+      "checksum": "cc0714031f3fb0dff20566a1e59db84c"
+    },
+    {
       "version": "1.20.0",
       "min_core_version": "3.7.0",
       "changelog": "Names in Theo's own voice, more of his lines, and livelier hellos. The names and titles in Theo's lines are now said by a voice trained on his (Pocket TTS taught by the voice that made his lines), in place of Pocket TTS's own: nearer his pitch and sound, and more names said right, among them names in capitals said as words (CHVRCHES, STRFKR, MSTRKRFT), SZA and Laufey, and classical titles' catalog numbers and movements. 2,720 more of Theo's lines are in, and 1,014 hellos and openings (\"Hey, it's Theo, your DJ.\") are said again, livelier. A server that has the voice downloads only what's new, about 397 MB, not the whole voice again: Update the Voice on this plugin's page or in Audity. The app no longer loses touch with the DJ for a few seconds while a newly downloaded voice is readied. The DJ engine updates itself to audity-dj-engine-1.19.0 (153 KB).",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.20.0.zip",
-      "checksum": "2ee3310538dd7b771ce5cb1a623e0475"
+      "imageUrl": ""
     },
     {
       "version": "1.19.0",
