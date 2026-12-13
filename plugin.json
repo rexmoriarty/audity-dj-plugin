@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.22.0",
+      "min_core_version": "3.7.0",
+      "changelog": "Clearer names. The names and titles in Theo's lines are said through a decoder retrained for his name voice, in place of Pocket TTS's own, so they keep the crisp top end of the sentences around them instead of sounding muffled next to them. A server that has the voice downloads only what's new, about 439 MB: Update the Voice on this plugin's page or in Audity. The DJ engine stays audity-dj-engine-1.20.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.22.0.zip",
+      "checksum": "8c0e0c330d57cae6ed25af0316d2c104"
+    },
+    {
       "version": "1.21.0",
       "min_core_version": "3.7.0",
       "changelog": "Two fixes. Music asked for as a journey (\"start with disco, move on to funk, and finish with some rock\") is read as its parts in turn, and with Audity's next build each part plays in its turn. A score whose tag doesn't say what it's from is said as a soundtrack, a film score only where the tag says film or movie. The DJ engine updates itself to audity-dj-engine-1.20.0 (154 KB).",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.21.0.zip",
-      "checksum": "cc0714031f3fb0dff20566a1e59db84c"
+      "imageUrl": ""
     },
     {
       "version": "1.20.0",
