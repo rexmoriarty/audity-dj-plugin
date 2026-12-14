@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.24.0",
+      "min_core_version": "3.7.0",
+      "changelog": "Long requests, a song for the set's end, and names said loosely. A song asked for the end plays there, the DJ's music first: \"play some Miles Davis and end with Blue in Green\", \"save Save the Last Dance for Me for last\" or \"Cornfield Chase to end\", and the answer says \"Ending with Blue in Green.\" (Audity build 48; earlier builds play it after the first part, as before). Long requests of many parts are read part by part: \"start with some Miles Davis, then ease into 70s soul, after that some 80s pop, and finally close it out with some rock\", parts counted off (\"first\u2026, second\u2026, and last\u2026\"), \"their later stuff\", \"no Al Green\" and \"but not Dreams\", a band by its leader, and \"something from Thriller\" as the album. A song named a small word off, with its words swapped or a joining word left out, is found (\"blue is green\", \"blue green\": Blue in Green), and \"similar\" or \"-ish\" asks for others like them too. A title holding a word that splits requests stays whole (\"end with At Last\", \"then Then Came You\"). Theo seldom calls the songs coming \"a set\". The DJ engine updates itself to audity-dj-engine-1.22.0 (166 KB).",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.24.0.zip",
+      "checksum": "01d1a91e8e2481f6d256945b215d6242"
+    },
+    {
       "version": "1.23.0",
       "min_core_version": "3.7.0",
       "changelog": "Asks read more ways, and Theo tells a song's days. Which part of an artist's career you ask for: \"their early stuff\", \"early Radiohead\", \"late Steely Dan\" or \"Taylor Swift's newer songs\" plays the years of their first or last albums in your library, not any of theirs; said of the artist playing, \"older\" and \"newer\" are still before or after the song on. What the music's for, however it's said: \"songs for when it's raining\", \"music for working out\", \"something to fall asleep to\" and \"music for a cold winter night\" are read as how they should feel, so they play by it without CLAP too. \"Play this whole album\" plays the album of the song on. A song's days are facts Theo weighs far above the rest on their day, in answers and set lines alike: its album came out this day years ago (\"Here's Badfinger\u2026 Baby Blue. Fifty-five years old today.\"), or this week, and its artist's birthday, or born or formed on this day. Once told, a day is far less likely again that day, so it's never said every time the song plays. That a song is your most played by its artist is said after its name, by her, him or them (\"It's your top song by her.\"). What Theo says of a song you ask for comes after its name, in words that point back to it (\"Here's Fleetwood Mac\u2026 Dreams. That makes three plays of this one this week.\"), not before it as \"this one\" or \"this next one\". Who made it, when its album came out and when its artist began come from the artists' facts on your server where Audity doesn't send them. The DJ engine updates itself to audity-dj-engine-1.21.0 (161 KB).",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.23.0.zip",
-      "checksum": "dc2c32daa64807cf6c549e9ba2c9f6ae"
+      "imageUrl": ""
     },
     {
       "version": "1.22.0",
