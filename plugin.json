@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.25.0",
+      "min_core_version": "3.7.0",
+      "changelog": "More names said right. Theo's name voice is trained further on the names it said unlike his main voice, about 1,000 of the 2,300 most played artists' names it was tested on, each found by listening, none listed by hand. Juice WRLD is said as a word, not spelled out, and names in capitals like MGMT are still said as their letters. On the test's lines, takes said unlike Theo's main voice fell by about a third. It now copies Theo from a 4.6-second take of his, about as long as what it was trained on. A server that has the voice downloads only what's new, about 438 MB: Update the Voice on this plugin's page or in Audity. The DJ engine stays audity-dj-engine-1.22.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.25.0.zip",
+      "checksum": "7e56d3f5045eb150f6ceff815763c833"
+    },
+    {
       "version": "1.24.0",
       "min_core_version": "3.7.0",
       "changelog": "Long requests, a song for the set's end, and names said loosely. A song asked for the end plays there, the DJ's music first: \"play some Miles Davis and end with Blue in Green\", \"save Save the Last Dance for Me for last\" or \"Cornfield Chase to end\", and the answer says \"Ending with Blue in Green.\" (Audity build 48; earlier builds play it after the first part, as before). Long requests of many parts are read part by part: \"start with some Miles Davis, then ease into 70s soul, after that some 80s pop, and finally close it out with some rock\", parts counted off (\"first\u2026, second\u2026, and last\u2026\"), \"their later stuff\", \"no Al Green\" and \"but not Dreams\", a band by its leader, and \"something from Thriller\" as the album. A song named a small word off, with its words swapped or a joining word left out, is found (\"blue is green\", \"blue green\": Blue in Green), and \"similar\" or \"-ish\" asks for others like them too. A title holding a word that splits requests stays whole (\"end with At Last\", \"then Then Came You\"). Theo seldom calls the songs coming \"a set\". The DJ engine updates itself to audity-dj-engine-1.22.0 (166 KB).",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.24.0.zip",
-      "checksum": "01d1a91e8e2481f6d256945b215d6242"
+      "imageUrl": ""
     },
     {
       "version": "1.23.0",
