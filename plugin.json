@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.26.0",
+      "min_core_version": "3.7.0",
+      "changelog": "Theo says what a set is and how it sounds in one sentence. Where a set of your new, favorite, long-unheard, lesser-played or most-played songs, or one he picked, shares a genre, about half of the lines that start it now say both at once, across 499 genres: \"Here's some rock you haven't heard yet.\", \"Some of your favorite jazz, coming up.\", \"Let's dust off some hip-hop you haven't played in a while.\" (10,151 new lines in his voice). A few dozen of his hellos are livelier. A server that has the voice downloads only what's new, about 791 MB: Update the Voice on this plugin's page or in Audity. The DJ engine stays audity-dj-engine-1.22.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.26.0.zip",
+      "checksum": "2e9edb17dbc4b83da72082cc7bfb10ed"
+    },
+    {
       "version": "1.25.0",
       "min_core_version": "3.7.0",
       "changelog": "More names said right. Theo's name voice is trained further on the names it said unlike his main voice, about 1,000 of the 2,300 most played artists' names it was tested on, each found by listening, none listed by hand. Juice WRLD is said as a word, not spelled out, and names in capitals like MGMT are still said as their letters. On the test's lines, takes said unlike Theo's main voice fell by about a third. It now copies Theo from a 4.6-second take of his, about as long as what it was trained on. A server that has the voice downloads only what's new, about 438 MB: Update the Voice on this plugin's page or in Audity. The DJ engine stays audity-dj-engine-1.22.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.25.0.zip",
-      "checksum": "7e56d3f5045eb150f6ceff815763c833"
+      "imageUrl": ""
     },
     {
       "version": "1.24.0",
