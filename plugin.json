@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.28.0",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo's lines say why a song is coming and something true about it, and they come sooner. Your hub now keeps its model loaded. Ollama lets a model go after 5 idle minutes, and the next line waited while all of it loaded again, so a session's first line often timed out. The model now also loads when the app opens or a session starts, and when you save AI Hub. A set's line now says why its songs were picked and one true thing about the artist: where they're from, when they began, or which of their albums it is, from the voice's facts. It ends on the song. Lines that said \"Billy Joel's piano\", ran three short sentences, or spelled a number out are no longer turned away and said plainly. A line that is said plainly still says why the set was picked. Theo's voice starts on the hub the moment a line is written. Theo's Last Lines show when each line's first words came. The DJ engine updates itself to audity-dj-engine-1.24.0 (219 KB).",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.28.0.zip",
+      "checksum": "4889a612e8c1f1b0e83cd70de7fd2203"
+    },
+    {
       "version": "1.27.1",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview) is easier to set up, and quicker. Under Theo's Brain, type your AI hub's address and press Find; it fills in the rest. The Model list now shows every model your hub has and picks none for you, so choose the quickest that's good enough: a model that uses a few billion of its parameters per word, like a 35B-A3B, writes several times faster than a dense 31B. It no longer shrinks to the saved model after Save. The line under Test and Save says what's saved and what's only picked. A song with a long classical title is named the way you'd say it (\"Deux Arabesques\", not its catalog number and movement), so Theo's line is written once instead of twice and then said plainly. Theo's Last Lines on the page show how long the model took for each and what any line said plainly broke. The model's music quiz waits while the DJ is using the hub. The DJ engine updates itself to audity-dj-engine-1.23.1 (215 KB).",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.27.1.zip",
-      "checksum": "e4fcc00b125356743361026ac8f00e68"
+      "imageUrl": ""
     },
     {
       "version": "1.27.0",
