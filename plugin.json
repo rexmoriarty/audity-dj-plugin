@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.27.1",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview) is easier to set up, and quicker. Under Theo's Brain, type your AI hub's address and press Find; it fills in the rest. The Model list now shows every model your hub has and picks none for you, so choose the quickest that's good enough: a model that uses a few billion of its parameters per word, like a 35B-A3B, writes several times faster than a dense 31B. It no longer shrinks to the saved model after Save. The line under Test and Save says what's saved and what's only picked. A song with a long classical title is named the way you'd say it (\"Deux Arabesques\", not its catalog number and movement), so Theo's line is written once instead of twice and then said plainly. Theo's Last Lines on the page show how long the model took for each and what any line said plainly broke. The model's music quiz waits while the DJ is using the hub. The DJ engine updates itself to audity-dj-engine-1.23.1 (215 KB).",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.27.1.zip",
+      "checksum": "e4fcc00b125356743361026ac8f00e68"
+    },
+    {
       "version": "1.27.0",
       "min_core_version": "3.7.0",
       "changelog": "Theo can now write his lines on an AI hub (preview). Under Theo's Brain on this plugin's page, choose Built-in, as before (on this server alone, every line of Theo's written and heard ahead), or AI Hub: a chat model on a Mac with Apple silicon or a PC with an NVIDIA card, with Audity Hub saying the lines in Theo's own voice beside it, writes each line on the spot and searches all your music, so very specific and long requests work. Find a Hub looks for one. Test checks that it writes, uses its tools, speaks and reads a long request, then asks the model 50 questions on music marked by MusicBrainz: only a model that gets most right, with at most 1 wrong in 50, may say what it knows itself, and every name and number Theo says must come from your music, its facts or your own words. Try a Request asks it as an account's app would, shows what it would play and how long it took, and plays Theo's line. Nothing switches by itself: if the hub stops answering, Audity says so. Until Audity waits longer for them (an app update), a request that takes the hub more than 6 seconds fails in the app. The DJ engine updates itself to audity-dj-engine-1.23.0 (213 KB).",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.27.0.zip",
-      "checksum": "66f24162dd1729f6bf85051ae81ee029"
+      "imageUrl": ""
     },
     {
       "version": "1.26.0",
