@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.27.0",
+      "min_core_version": "3.7.0",
+      "changelog": "Theo can now write his lines on an AI hub (preview). Under Theo's Brain on this plugin's page, choose Built-in, as before (on this server alone, every line of Theo's written and heard ahead), or AI Hub: a chat model on a Mac with Apple silicon or a PC with an NVIDIA card, with Audity Hub saying the lines in Theo's own voice beside it, writes each line on the spot and searches all your music, so very specific and long requests work. Find a Hub looks for one. Test checks that it writes, uses its tools, speaks and reads a long request, then asks the model 50 questions on music marked by MusicBrainz: only a model that gets most right, with at most 1 wrong in 50, may say what it knows itself, and every name and number Theo says must come from your music, its facts or your own words. Try a Request asks it as an account's app would, shows what it would play and how long it took, and plays Theo's line. Nothing switches by itself: if the hub stops answering, Audity says so. Until Audity waits longer for them (an app update), a request that takes the hub more than 6 seconds fails in the app. The DJ engine updates itself to audity-dj-engine-1.23.0 (213 KB).",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.27.0.zip",
+      "checksum": "66f24162dd1729f6bf85051ae81ee029"
+    },
+    {
       "version": "1.26.0",
       "min_core_version": "3.7.0",
       "changelog": "Theo says what a set is and how it sounds in one sentence. Where a set of your new, favorite, long-unheard, lesser-played or most-played songs, or one he picked, shares a genre, about half of the lines that start it now say both at once, across 499 genres: \"Here's some rock you haven't heard yet.\", \"Some of your favorite jazz, coming up.\", \"Let's dust off some hip-hop you haven't played in a while.\" (10,151 new lines in his voice). A few dozen of his hellos are livelier. A server that has the voice downloads only what's new, about 791 MB: Update the Voice on this plugin's page or in Audity. The DJ engine stays audity-dj-engine-1.22.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.26.0.zip",
-      "checksum": "2e9edb17dbc4b83da72082cc7bfb10ed"
+      "imageUrl": ""
     },
     {
       "version": "1.25.0",
