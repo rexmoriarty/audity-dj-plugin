@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.32.1",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo brings each song in as it sounds, by AudioMuse-AI's own analysis of it: lively for something upbeat, low and unhurried for something slow or sad, calm in between; for a song it hasn't analyzed, the model picks. On an Audity Hub older than 1.3.0 every line had been said in his calm mood, whatever the song. And he says a line a sentence at a time, as his voice was trained, which moves more than several in one go. His lines are no longer turned away for a title's own words. The check that he names only what he was given took every \"I\" out of a name first, so \"How Will I Know\" was looked for as \"How Will Know\", not found, and his line written again and then not said; an album called \"The Collection\", a name with a symbol in it, or a nickname in quotes could be turned away too. Of 60,000 lines about real albums, 3 in 100 were turned away wrongly before and fewer than 1 in 1,000 now, with made-up names caught as often as before. The plugin page and the app's log say where the time went for a line that wasn't said as well. The DJ engine updates itself to audity-dj-engine-1.28.1.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.32.1.zip",
+      "checksum": "cc223e2cf9024c48065ae4c4b90805fe"
+    },
+    {
       "version": "1.32.0",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo talks again on a model that thinks before it writes, such as Qwen, and answers sooner. With Ollama, the DJ now asks on Ollama's own chat, where every request of the DJ's tells the model not to think, from the very first, while Open WebUI and anything else asking the same model keep their own way. A model Open WebUI or another app has loaded already is used as it is, so the DJ and they never make Ollama load it again for each other; one the DJ loads itself is loaded with the room his requests take (32,768 tokens), where Ollama's own default on an NVIDIA card is many times that with a lot of memory and too little on a small one. The plugin page's last lines and its Try It say where each line's time went on the hub: loading the model, reading (and how much of it the hub had kept from before), writing. On any other server, the first reply that thinks unasked finds out whether the model stops when asked, kept from then on. The DJ's mic stops as soon as what you've said sounds finished, as 1.31.0 said it would: the engine left out the app's asking, so it always waited out the quiet after your words. The plays, lines heard and sets your app sends are kept in a statement for every thousand rather than one each. The DJ engine updates itself to audity-dj-engine-1.28.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.32.0.zip",
-      "checksum": "476f091e164dd57742a9ade4903a26c6"
+      "imageUrl": ""
     },
     {
       "version": "1.31.0",
