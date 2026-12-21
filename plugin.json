@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.32.0",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo talks again on a model that thinks before it writes, such as Qwen, and answers sooner. With Ollama, the DJ now asks on Ollama's own chat, where every request of the DJ's tells the model not to think, from the very first, while Open WebUI and anything else asking the same model keep their own way. A model Open WebUI or another app has loaded already is used as it is, so the DJ and they never make Ollama load it again for each other; one the DJ loads itself is loaded with the room his requests take (32,768 tokens), where Ollama's own default on an NVIDIA card is many times that with a lot of memory and too little on a small one. The plugin page's last lines and its Try It say where each line's time went on the hub: loading the model, reading (and how much of it the hub had kept from before), writing. On any other server, the first reply that thinks unasked finds out whether the model stops when asked, kept from then on. The DJ's mic stops as soon as what you've said sounds finished, as 1.31.0 said it would: the engine left out the app's asking, so it always waited out the quiet after your words. The plays, lines heard and sets your app sends are kept in a statement for every thousand rather than one each. The DJ engine updates itself to audity-dj-engine-1.28.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.32.0.zip",
+      "checksum": "476f091e164dd57742a9ade4903a26c6"
+    },
+    {
       "version": "1.31.0",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): a song you ask for plays where Built-in would play it: right away, unless you ask to queue it (\"add it to the queue\") or for it later (\"play it next\", \"after this one\"); the model no longer picks. It's told where the song goes before it writes Theo's line, so the line says what really happens, and it names a song you asked for with its artist. With an app that says the DJ is off, the line that starts the DJ opens with a hello. Every line Theo says on AI Hub is the model's: one it writes against his rules twice isn't said (the music plays on), and the app's log and the plugin's page say what it broke, where a plain line from the set was said before. The model is told what's on (or that nothing is) and what you and the DJ played in the last hour and day, and can look back over any hours or days of your plays, every one counted with who chose it; Theo's own last lines are no longer taken for what's playing. It picks how Theo says each line from the moods his voice was trained in. His instructions are rewritten to sound like a friend at the decks: short, about you, energy that follows the music. Audity can ask whether what you said sounds finished and stop listening then. With Audity Hub 1.3.0, the hub loads Theo's voice and Whisper only while a DJ session is on, alongside the model, and hears you before it voices a line. The DJ engine updates itself to audity-dj-engine-1.27.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.31.0.zip",
-      "checksum": "2c460b933aacf206ce5e2a53e9cfbc1e"
+      "imageUrl": ""
     },
     {
       "version": "1.30.0",
