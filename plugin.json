@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.30.0",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): your hub holds its model for exactly as long as a DJ session is on. Turning the DJ on loads it, it stays loaded with no time limit while the DJ is on, and turning the DJ off frees the hub's memory at once. Opening Audity no longer loads it. A phone that goes away without turning the DJ off (its battery dies, it leaves the Wi-Fi) ends its session about 2 minutes after it last checked in. If the plugin stops while the model is held, it's let go then, or as the plugin starts again. The plugin's page shows how long your hub took to load the model. The DJ engine updates itself to audity-dj-engine-1.26.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.30.0.zip",
+      "checksum": "f96d0c8ac7798261be4756225b68f657"
+    },
+    {
       "version": "1.29.0",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo's lines can be heard as they're said. Your hub speaks a line in pieces, and the plugin now passes each piece on as it comes, for an Audity build that plays it that way, instead of waiting for the whole line. A line the app is waiting on, like the DJ button's or a request's answer, now goes before one being made ahead for the next set. With Audity Hub 1.2.0, what you say to the DJ is heard by the hub's Whisper on its GPU, given your artists' names, in a fraction of a second; with an older hub it's heard on this server as before. Your hub now keeps its model loaded for 30 minutes after the DJ last used it, instead of for good, so its memory is freed when no one's listening; it loads again as the app opens. The DJ engine updates itself to audity-dj-engine-1.25.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.29.0.zip",
-      "checksum": "152bbc2b97a54429f58923ebc10b131d"
+      "imageUrl": ""
     },
     {
       "version": "1.28.0",
