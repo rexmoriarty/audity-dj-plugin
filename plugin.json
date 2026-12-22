@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.32.4",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo comes on as someone who knows when they last saw you. If he was on with you earlier today he says no hello and just gets to the music; if it's been weeks he can be glad you're back. He doesn't tell you what day or time it is unless your own plays make it the reason for the song. What he says of your listening is checked against your plays: a song's called a regular only if it has been, and the DJ's own picks don't count. He says the song and its artist once, at the end, stops opening with \"Same album\" and \"Here's\", and no longer reads a song's measurements out (\"quick, high energy\"). A song you add to play next is said to be coming, not as if it were on. You can ask for a song without its exact name: \"the king's song from Hamilton\", \"that one from The Boys season five\", \"Dave Grohl's other band\". A title heard wrong is found with nobody named: \"Raisin' Up\" is Raise Him Up. An album's name can be loose too. \"Frank Sinatra and similar\" plays him and others like him, and what you say next can follow from what you just said. When he can't find something he says so in his own words, and if he asks you something, an Audity that can will listen again by itself. Built-in: an album asked for plays whole and in its order, shuffled if you say shuffle, and a few of it if you ask for some. The DJ engine updates itself to audity-dj-engine-1.28.4.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.32.4.zip",
+      "checksum": "fadd0bdb2ff8f767f79678df87dbcbb8"
+    },
+    {
       "version": "1.32.3",
       "min_core_version": "3.7.0",
       "changelog": "A song you ask for by its title and artist is found when the title was heard wrong: \"So Easy by Dua Lipa\" is her \"Go Easy\", \"Eat It by Michael Jackson\" his \"Beat It\". The songs of the artist you named are looked through first, by how their titles sound, and only then everyone else's; before, other artists' songs of the title as it was heard came first, and yours last or not at all. Of 201 titles a speech recognizer really misheard in a car's sound, the one meant now comes first in 179 and is missed in 14; before, 143 and 54. Built-in finds them the same way. With AI Hub (preview), it's found in one look rather than several, so such a request is answered sooner, and a song your library hasn't is said to be missing. An album plays the way you ask for it: all of it in its order, or some of it, by what you said; every album had played whole, \"some music from the album\" too. Shuffled is ready for an app that can. Theo no longer tells you that you pressed a button or asked for a change, gives one fact about who's coming up rather than several about both, and says a song is new to you, not its singer. The DJ engine updates itself to audity-dj-engine-1.28.3.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.32.3.zip",
-      "checksum": "7a6930ec3a82f94f9af8ef7fbafd064c"
+      "imageUrl": ""
     },
     {
       "version": "1.32.2",
