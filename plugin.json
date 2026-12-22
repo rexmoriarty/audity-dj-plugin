@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.33.1",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo's first try at a line is used. On some models most were turned away over how they were numbered, and a plainer second try was what you heard. He has more life in what he says and reads out less: a couple of things about the next song, not every one. Ask for an artist and he says who it is, and what you've been playing of theirs. He no longer calls a song new to you that you've played, says what town an artist's from, or takes a fact of one singer for another's. A request is answered quicker where his line speaks of the song that was on: it isn't written again. After \"sad songs for the next half hour\", \"make it sadder\" goes by what's on again, and music for the next set isn't taken as on already. The DJ engine updates itself to audity-dj-engine-1.29.1.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.33.1.zip",
+      "checksum": "25481a5b84153de2efb61990b96cd17d"
+    },
+    {
       "version": "1.33.0",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo talks like a radio host who knows you, and says what's coming and why it's yours before the first song. He writes a few versions of each line and says the one he'd say to a friend, unless it sounds like something he's said before: every line he writes is kept, so a phrase isn't used again and again. He only says \"from this to that\" when something was really playing: with nothing on, or a song left paused, he starts from there. He no longer guesses at the time of day. Ask for a song by a line of it you half remember, even with the wrong name for who sings it; if it isn't in your music, he says which one he thinks it is. \"Make the next song something sad\" plays that one and goes back to the set. \"Make it sadder\" or \"just the early stuff\" keeps the rest of what you'd asked for. Ask for what you were into last April, less of an artist, only songs under three minutes, what someone produced, a set that starts calm, builds and ends on a song you name, or what you've been listening to lately. Rate a song and ask for more like it, and the song plays on. Music for \"the next set\", and for half an hour, waits for an Audity that can do it; until then it comes in after the song that's on. Built-in: \"when these are done, some jazz\" waits for the song that's on. The DJ engine updates itself to audity-dj-engine-1.29.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.33.0.zip",
-      "checksum": "3233c80d518b9043b5179087087ff9c5"
+      "imageUrl": ""
     },
     {
       "version": "1.32.4",
