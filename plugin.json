@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.33.0",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo talks like a radio host who knows you, and says what's coming and why it's yours before the first song. He writes a few versions of each line and says the one he'd say to a friend, unless it sounds like something he's said before: every line he writes is kept, so a phrase isn't used again and again. He only says \"from this to that\" when something was really playing: with nothing on, or a song left paused, he starts from there. He no longer guesses at the time of day. Ask for a song by a line of it you half remember, even with the wrong name for who sings it; if it isn't in your music, he says which one he thinks it is. \"Make the next song something sad\" plays that one and goes back to the set. \"Make it sadder\" or \"just the early stuff\" keeps the rest of what you'd asked for. Ask for what you were into last April, less of an artist, only songs under three minutes, what someone produced, a set that starts calm, builds and ends on a song you name, or what you've been listening to lately. Rate a song and ask for more like it, and the song plays on. Music for \"the next set\", and for half an hour, waits for an Audity that can do it; until then it comes in after the song that's on. Built-in: \"when these are done, some jazz\" waits for the song that's on. The DJ engine updates itself to audity-dj-engine-1.29.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.33.0.zip",
+      "checksum": "3233c80d518b9043b5179087087ff9c5"
+    },
+    {
       "version": "1.32.4",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo comes on as someone who knows when they last saw you. If he was on with you earlier today he says no hello and just gets to the music; if it's been weeks he can be glad you're back. He doesn't tell you what day or time it is unless your own plays make it the reason for the song. What he says of your listening is checked against your plays: a song's called a regular only if it has been, and the DJ's own picks don't count. He says the song and its artist once, at the end, stops opening with \"Same album\" and \"Here's\", and no longer reads a song's measurements out (\"quick, high energy\"). A song you add to play next is said to be coming, not as if it were on. You can ask for a song without its exact name: \"the king's song from Hamilton\", \"that one from The Boys season five\", \"Dave Grohl's other band\". A title heard wrong is found with nobody named: \"Raisin' Up\" is Raise Him Up. An album's name can be loose too. \"Frank Sinatra and similar\" plays him and others like him, and what you say next can follow from what you just said. When he can't find something he says so in his own words, and if he asks you something, an Audity that can will listen again by itself. Built-in: an album asked for plays whole and in its order, shuffled if you say shuffle, and a few of it if you ask for some. The DJ engine updates itself to audity-dj-engine-1.28.4.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.32.4.zip",
-      "checksum": "fadd0bdb2ff8f767f79678df87dbcbb8"
+      "imageUrl": ""
     },
     {
       "version": "1.32.3",
