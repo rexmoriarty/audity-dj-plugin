@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.32.3",
+      "min_core_version": "3.7.0",
+      "changelog": "A song you ask for by its title and artist is found when the title was heard wrong: \"So Easy by Dua Lipa\" is her \"Go Easy\", \"Eat It by Michael Jackson\" his \"Beat It\". The songs of the artist you named are looked through first, by how their titles sound, and only then everyone else's; before, other artists' songs of the title as it was heard came first, and yours last or not at all. Of 201 titles a speech recognizer really misheard in a car's sound, the one meant now comes first in 179 and is missed in 14; before, 143 and 54. Built-in finds them the same way. With AI Hub (preview), it's found in one look rather than several, so such a request is answered sooner, and a song your library hasn't is said to be missing. An album plays the way you ask for it: all of it in its order, or some of it, by what you said; every album had played whole, \"some music from the album\" too. Shuffled is ready for an app that can. Theo no longer tells you that you pressed a button or asked for a change, gives one fact about who's coming up rather than several about both, and says a song is new to you, not its singer. The DJ engine updates itself to audity-dj-engine-1.28.3.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.32.3.zip",
+      "checksum": "7a6930ec3a82f94f9af8ef7fbafd064c"
+    },
+    {
       "version": "1.32.2",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo says every line in his lively voice, whatever the song, as most of Built-in's lines are; 1.32.1 had him say a slow or sad song low. What he says between songs is rewritten: he takes you from one song to the next, by how the feel changes and the one thing that most joins the two or sets them apart, and ends on the song and who it's by, with nothing trailing after. He's told how the song that's ending sounds as well as the next one, and with a request, how the song that's on sounds, by AudioMuse-AI's own analysis, so he doesn't make a sound up. With a request he's told how often you've played each song he finds in the last day, and says no more of your listening than that: he had said you'd been leaning on a song \"all day\" with nothing to go on. The day and hour are for a hello, and how many times you've played a song for a line about your listening. A line that only names the song, runs on after it or repeats words of his is written once more, and said as it was if that's no better. A short year ('95) is no longer turned away where he was given 1995. His instructions are read by the hub as the DJ turns on, so the first line and the first request have less to wait for where the hub keeps what it read. The DJ engine updates itself to audity-dj-engine-1.28.2.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.32.2.zip",
-      "checksum": "fc862bed9a2735009323b642a0f4e6b4"
+      "imageUrl": ""
     },
     {
       "version": "1.32.1",
