@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.33.2",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): what you ask for next is a new request. \"80s pop\", after you'd asked for Black Sabbath, played eighties pop by Black Sabbath. \"Make it sadder\", \"just the early stuff\" or \"just the rock ones\" keeps the rest of what you'd asked for. The DJ engine updates itself to audity-dj-engine-1.29.2.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.33.2.zip",
+      "checksum": "c6a6d8bd44fc11de62762e13cb2cd95b"
+    },
+    {
       "version": "1.33.1",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo's first try at a line is used. On some models most were turned away over how they were numbered, and a plainer second try was what you heard. He has more life in what he says and reads out less: a couple of things about the next song, not every one. Ask for an artist and he says who it is, and what you've been playing of theirs. He no longer calls a song new to you that you've played, says what town an artist's from, or takes a fact of one singer for another's. A request is answered quicker where his line speaks of the song that was on: it isn't written again. After \"sad songs for the next half hour\", \"make it sadder\" goes by what's on again, and music for the next set isn't taken as on already. The DJ engine updates itself to audity-dj-engine-1.29.1.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.33.1.zip",
-      "checksum": "25481a5b84153de2efb61990b96cd17d"
+      "imageUrl": ""
     },
     {
       "version": "1.33.0",
