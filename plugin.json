@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.34.0",
+      "min_core_version": "3.7.0",
+      "changelog": "A kind of music is that kind: \"80s pop\" no longer has pop rock, pop rap or pop punk in it. An album is found by its first words beside who it's by, so \"Chet Baker sings and plays\" is that album. A song asked for by its title and artist with no \"by\" (\"Photograph Def Leppard\") is theirs, not another artist's song of that name. A song and more of an artist (\"Call Me and some other hits by Frank Sinatra\") plays the song and then theirs. \"The best of\" someone is theirs, not a song called The Best. All of that in Built-in too. AI Hub (preview): your plays are counted once each, so a song you've played once or twice isn't called a habit, and \"how many times have I played this\" is right. Theo pauses where he'd take a beat, and a line made ahead is the best of three tries. A line for an album or an artist ends on it. He no longer tells you what you're already listening to, says the same thing about an artist each time, or shouts a name with an exclamation mark. What the DJ's page suggests isn't taken as something you said. Several songs asked for at once all play. A kind of music is answered quicker, with less looking first. The DJ engine updates itself to audity-dj-engine-1.30.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.34.0.zip",
+      "checksum": "2ac1fead3e15944b76e66be71ff5e87c"
+    },
+    {
       "version": "1.33.2",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): what you ask for next is a new request. \"80s pop\", after you'd asked for Black Sabbath, played eighties pop by Black Sabbath. \"Make it sadder\", \"just the early stuff\" or \"just the rock ones\" keeps the rest of what you'd asked for. The DJ engine updates itself to audity-dj-engine-1.29.2.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.33.2.zip",
-      "checksum": "c6a6d8bd44fc11de62762e13cb2cd95b"
+      "imageUrl": ""
     },
     {
       "version": "1.33.1",
