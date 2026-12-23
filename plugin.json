@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.34.1",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): ask for a song, an album or an artist and Theo brings it on: what he makes of it first, one true thing as the reason, and always the name and who it's by at the end. He's told what it has been to you (when it was last on, whether anyone's been on more lately, which of their albums it's off), where before he had little but its tags and made something up. What he says of your listening is checked against your plays just before he says it, so a song you've played twice isn't one you've been \"circling for a while\", and one you've played five times this month hasn't \"been quiet\". A line that won't do gets three new tries, and the best of all of them is said. Songs from the late 2010s are no longer called late twenties. The DJ engine updates itself to audity-dj-engine-1.30.1.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.34.1.zip",
+      "checksum": "b354bd6ac76ab31dda9d647740915f79"
+    },
+    {
       "version": "1.34.0",
       "min_core_version": "3.7.0",
       "changelog": "A kind of music is that kind: \"80s pop\" no longer has pop rock, pop rap or pop punk in it. An album is found by its first words beside who it's by, so \"Chet Baker sings and plays\" is that album. A song asked for by its title and artist with no \"by\" (\"Photograph Def Leppard\") is theirs, not another artist's song of that name. A song and more of an artist (\"Call Me and some other hits by Frank Sinatra\") plays the song and then theirs. \"The best of\" someone is theirs, not a song called The Best. All of that in Built-in too. AI Hub (preview): your plays are counted once each, so a song you've played once or twice isn't called a habit, and \"how many times have I played this\" is right. Theo pauses where he'd take a beat, and a line made ahead is the best of three tries. A line for an album or an artist ends on it. He no longer tells you what you're already listening to, says the same thing about an artist each time, or shouts a name with an exclamation mark. What the DJ's page suggests isn't taken as something you said. Several songs asked for at once all play. A kind of music is answered quicker, with less looking first. The DJ engine updates itself to audity-dj-engine-1.30.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.34.0.zip",
-      "checksum": "2ac1fead3e15944b76e66be71ff5e87c"
+      "imageUrl": ""
     },
     {
       "version": "1.33.2",
