@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.37.2",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): asked for orchestral music, Theo starts with an orchestra, not a piano on its own, and he only names instruments he knows are in the music. He no longer talks about a song you left paused as if you were listening to it, or gives the last artist as who the next song is by. He can also answer about your queue (what's next, who added it, how long is left, shuffle and repeat), once your Audity app sends it, which it doesn't yet. No new model, and nothing to do on your AI hub. The DJ engine updates itself to audity-dj-engine-1.33.2",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.37.2.zip",
+      "checksum": "1dfeda41ec05e57d2d6275a647a60652"
+    },
+    {
       "version": "1.37.1",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo says hello as himself now and then (\"Hey, it's Theo. Hope your evening's going well.\"), the first time he's on in a day, or after a while away; never the same way every time. A set is no longer called all one kind of music because its first song is. He opens a set with something to say, not only \"Morning.\" or the decade it's from, and the time of day he says is the time it is. No new model, and nothing to do on your AI hub. The DJ engine updates itself to audity-dj-engine-1.33.1",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.37.1.zip",
-      "checksum": "88c789c2db2f53a1eda46b078a5f26f3"
+      "imageUrl": ""
     },
     {
       "version": "1.37.0",

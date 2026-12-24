@@ -161,6 +161,8 @@ The first is nginx and the second is Caddy, with `audiomuse` standing for AudioM
 
 ## What's new
 
+**Updating from 1.37.1:** nothing to download by hand, and nothing to do on AI Hub's machine: the plugin fetches its new engine (336 KB) by itself. With AI Hub, orchestral music starts with an orchestra, not a piano on its own, and Theo only names instruments he knows are in the music. A song you left paused isn't talked about as if you were listening to it. He can also answer about your queue once your Audity app sends it, which it doesn't yet. With Built-in, nothing changes.
+
 **Updating from 1.37.0:** nothing to download by hand, and nothing to do on AI Hub's machine: the plugin fetches its new engine (333 KB) by itself. With AI Hub, Theo says hello as himself now and then, or with a kind word for your day, the first time he's on in a day. A set is no longer called all one kind of music because its first song is, and he opens a set with something to say, not only the decade it's from. With Built-in, nothing changes.
 
 **Updating from 1.36.0:** the plugin fetches its new engine (about 330 KB) by itself. If you use AI Hub with [Audity Hub 1.5.0](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/hub-1.5.0), there's nothing to do on its machine: Theo's new model (5.8 GB) comes to it by itself, or as you press **Check for Updates** on the plugin's page, and takes over while no DJ is on. Until then the one you have goes on. His lines are longer and warmer, and he can be asked for far more: music by your listening, several things at once, and questions about your listening and your music. What he can't do from there, he says. With Built-in, nothing changes.
