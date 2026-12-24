@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.35.1",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): a song, an album or an artist you ask to hear plays right away, however you put it (\"switch up the vibe and let's play Human Nature\" used to wait for the song on to end). An artist you ask for mostly starts with a song of theirs you play, your most played first of all. Theo says you've had a lot of someone on only when they're among your most played artists this month. His lines end on the song's name, so the words after it aren't heard as part of the title. The first request after an update or a restart no longer waits while your music is read in. The DJ engine updates itself to audity-dj-engine-1.31.1.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.35.1.zip",
+      "checksum": "081e415db738fbaa6da311fab5f9743b"
+    },
+    {
       "version": "1.35.0",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo has a model of his own, made for this DJ, and it's the only one AI Hub uses now. It's much smaller than the one before it, picks what to play and writes his line in two short steps, and says something every time. It comes with Audity Hub 1.4.0: update Audity Hub on its machine first, then this add-on, or the DJ on AI Hub has no model to ask. Built-in needs nothing. What he says of your listening is told to him in full (\"4 months ago\", not only the month), and a length of time, a year or a decade he wasn't told is turned away. A mood, a kind of music or a decade asked for along with other things is always played. Whoever is on now isn't said to be missed. \"Make it calmer\" with nothing asked before it changes the music. A line nobody is waiting for any more is written no further, so the next one isn't held up behind it. The mic opens again only where he ends on a question. The DJ engine updates itself to audity-dj-engine-1.31.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.35.0.zip",
-      "checksum": "81f3011f83865be07ebb462095908e10"
+      "imageUrl": ""
     },
     {
       "version": "1.34.1",
