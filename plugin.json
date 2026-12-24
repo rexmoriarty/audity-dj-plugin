@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.36.0",
+      "min_core_version": "3.7.0",
+      "changelog": "There's a new page, with one thing to do at a time: it says whether Theo's ready and what to do next, Built-in and AI Hub are two choices side by side, and AI Hub is set up in three steps, with the command for a Mac or for Linux to copy. Theo's Last Lines show what each one answered and what it plays. AI Hub (preview): Theo's model and voice update by themselves now, or when you press Check for Updates on the page, with nothing to install again. For that, install Audity Hub 1.5.0 over the one you have once; until then it goes on as it was. A song Theo names is always the one that plays (\"that one Carly Rae Jepsen song I keep coming back to\" named one and played another). He says who a song's by. He no longer gives another song as the reason for the one you asked for, and says something's been on a lot only when it has. The DJ engine updates itself to audity-dj-engine-1.32.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.36.0.zip",
+      "checksum": "cb04ff9fd1f8413ea6750300ff247dfd"
+    },
+    {
       "version": "1.35.1",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): a song, an album or an artist you ask to hear plays right away, however you put it (\"switch up the vibe and let's play Human Nature\" used to wait for the song on to end). An artist you ask for mostly starts with a song of theirs you play, your most played first of all. Theo says you've had a lot of someone on only when they're among your most played artists this month. His lines end on the song's name, so the words after it aren't heard as part of the title. The first request after an update or a restart no longer waits while your music is read in. The DJ engine updates itself to audity-dj-engine-1.31.1.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.35.1.zip",
-      "checksum": "081e415db738fbaa6da311fab5f9743b"
+      "imageUrl": ""
     },
     {
       "version": "1.35.0",

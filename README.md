@@ -2,27 +2,78 @@
 
 The talking DJ for the Audity music app, as a plugin for [AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI). The DJ talks from your own server, for Navidrome, Jellyfin or Plex, whichever AudioMuse-AI is connected to. Once the plugin is installed, Audity finds it on its own: the DJ shows on every device signed in to your music server, and it talks with the phone locked.
 
+## Built-in or AI Hub
+
+Theo, the DJ, has two brains to choose from, on the plugin's page. You can switch at any time.
+
+| | **Built-in** | **AI Hub** (preview) |
+|---|---|---|
+| **Runs on** | your server, alone | your server, with a Mac or a PC with an NVIDIA card on your network |
+| **What Theo says** | lines recorded ahead, about 246,500 of them | every line written on the spot, about your own listening |
+| **What you can ask for** | a song, an artist, an album, a genre, a decade, a mood | the same, and very specific requests |
+| **To set it up** | the four steps under [Install](#install) | the same four steps, then [AI Hub](#ai-hub) |
+
+Start with Built-in: AI Hub is set up on top of it, and needs the same download.
+
 ## What you need
 
 - **[AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) 3.7.0 or later**, running and connected to your Navidrome, Jellyfin or Plex. Its own README covers installing it, most often with Docker Compose.
 - **AudioMuse-AI's port 8000 open on your home network**, as its compose file publishes it (`ports: - "8000:8000"` on the flask container), so your phone can reach it. Audity looks for it at your music server's address on that port. If it's on another machine or port, you type its address in Audity (below).
 - **Audity on your iPhone or iPad (iOS 27 or later), signed in to the same music server** AudioMuse-AI is connected to. The DJ uses the account Audity already signs in with; there's nothing more to sign in to.
-- **For AI Hub, if you want it (preview):** a machine on your network with [Ollama](https://ollama.com) and [Audity Hub 1.4.0](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/hub-1.4.0) on it, which brings Theo's own chat model and his voice: a Mac with Apple silicon, or a PC with an NVIDIA card. Without it, the DJ is Built-in, as before.
 - **On the server:** about 11.3 GB of disk and 1.8 GB of memory once the voice is in (about 13.5 GB free while it first downloads), and the internet while it downloads (from github.com, pypi.org and download.pytorch.org).
 
 ## Install
 
-1. In AudioMuse-AI, open **Plugins → Repositories** and add:
+1. **Add the plugin.** In AudioMuse-AI, open **Plugins → Repositories** and add:
 
    ```
    https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/manifest.json
    ```
 
-2. Under **Manage Plugins**, install **Audity DJ**, then tap **Apply now (restart)**.
-3. In Audity, open **Settings → Radio & Autoplay**. The DJ's switch shows there by itself once Audity finds the plugin. The first time, Audity asks to find devices on your local network: allow it, or it can't reach your server at home.
-4. Download the DJ's voice to your server, once: in Audity, tap **Download the Voice to Your Server** under the DJ's switch, or in AudioMuse-AI open **Audity DJ** in its menu and tap **Download the Voice**. Only an admin of your music server can start it from Audity (on Plex, the server's owner); anyone signed in to AudioMuse-AI as an admin can start it there. It downloads on the server, so your phone can close, and it takes about 2.9 GB on disk once it's in. The DJ is ready when it's done, and its station shows first in Stations.
+   Then under **Manage Plugins**, install **Audity DJ** and tap **Apply now (restart)**.
+2. **Download the voice.** Open **Audity DJ** in AudioMuse-AI's menu and tap **Download the Voice**. It's about 11.3 GB, once, and it goes on if you close the page. An admin of your music server can start it from Audity too, under the DJ's switch.
+3. **Let Audity find it.** In Audity, open **Settings → Radio & Autoplay**. The DJ's switch shows there by itself. The first time, Audity asks to find devices on your local network: allow it, or it can't reach your server at home.
+4. **Play it.** In Audity, open **Stations** and play **DJ**.
 
-New versions show under **Manage Plugins**, and updating keeps the downloaded voice. What each version changed is under **Updating** at the end of this page.
+That's Built-in, ready to use. For AI Hub, go on to the next part.
+
+## AI Hub
+
+AI Hub gives Theo a chat model of his own, on a machine on your network. A program called Audity Hub brings it, his voice and his hearing, and keeps them up to date.
+
+**1. Put Audity Hub on that machine.** It can be one of these:
+
+- **A Mac with Apple silicon**, macOS 14 or later.
+  1. Install [Ollama](https://ollama.com) and open it. In its settings, turn on **Expose Ollama to the network**, so your server can reach it.
+  2. Open Terminal, paste this and press Return:
+
+     ```
+     curl -fsSL https://github.com/rexmoriarty/audity-dj-plugin/releases/download/hub-1.5.0/install.sh | bash
+     ```
+
+  It needs about 25 GB free the first time. Near the end, Theo says a line and the hub hears it back, so you know it works.
+- **A Linux machine with an NVIDIA card** of about 12 GB, with Docker and the NVIDIA Container Toolkit. In a terminal, paste this:
+
+  ```
+  curl -fsSL https://github.com/rexmoriarty/audity-dj-plugin/releases/download/hub-1.5.0/audity-hub-1.5.0-docker.tar.gz | tar -xz && cd audity-hub && docker compose --profile chat up -d --build
+  ```
+
+  It brings an Ollama of its own. If the machine has one already, leave out `--profile chat` and put `AUDITY_HUB_OLLAMA=http://host.docker.internal:11434` in a `.env` file in that folder.
+
+**2. Find it.** On the plugin's page in AudioMuse-AI, under **Theo's Brain**, pick **AI Hub**, type that machine's IP address and press **Find**. If AudioMuse-AI runs on the same machine, leave the address empty.
+
+**3. Turn it on.** Press **Test and Turn On**. It checks that Theo writes, picks a song and talks from there, and only then turns AI Hub on. If something doesn't pass, it says what, and Built-in goes on.
+
+**Good to know**
+
+- Theo's models are in that machine's memory only while someone has the DJ on: his chat model takes about 6 GB, and his voice and hearing about 6 GB more.
+- If that machine is off, Theo says so in Audity. Built-in doesn't take over by itself; you can switch back on the plugin's page.
+- **Theo stays up to date.** When there's a newer model or voice, the hub downloads it from this repository's releases, checks every file, and changes over while no one has the DJ on. The plugin's page shows how far along it is, and **Check for Updates** there looks right away. There's nothing to install again. It never touches your other models in Ollama, or Ollama's settings. To turn that off, install it with `AUDITY_HUB_UPDATES=off`.
+- **Nothing found?** Check the address, that the machine is on and awake, and that its firewall lets your server reach ports 8000 (Audity Hub) and 11434 (Ollama).
+
+## Updating and keeping it
+
+New versions show under **Manage Plugins**, and updating keeps the downloaded voice. What each version changed is under **What's new** at the end of this page.
 
 To keep the voice when AudioMuse-AI's container is re-created, keep its plugin folder on your disk. If your compose file doesn't already, add this under the flask container's `volumes:`:
 
@@ -34,7 +85,7 @@ To keep the voice when AudioMuse-AI's container is re-created, keep its plugin f
 
 Audity says why on the DJ's pages, in Settings → Radio & Autoplay. By what it says:
 
-- **"It needs AudioMuse-AI with its Audity DJ plugin on your server."** Nothing answered as the plugin. Check that it's installed and AudioMuse-AI restarted (step 2). If AudioMuse-AI isn't on your music server's machine, Audity finds it by itself where the plugin announces itself on your home network with Bonjour (since 1.12.0). That's heard only with AudioMuse-AI's container on your network: `network_mode: host` on the flask container, or a macvlan network. On Docker's usual network the announcement stays inside Docker, so there, or if it's not on port 8000, type its address under **Get the DJ → AudioMuse-AI Address**: its machine's IP address or name with the port, as `nas.local:8000`. It can be changed later under **Settings → Radio & Autoplay → AudioMuse-AI Address**, as after moving AudioMuse-AI to another machine.
+- **"It needs AudioMuse-AI with its Audity DJ plugin on your server."** Nothing answered as the plugin. Check that it's installed and AudioMuse-AI restarted (step 1). If AudioMuse-AI isn't on your music server's machine, Audity finds it by itself where the plugin announces itself on your home network with Bonjour (since 1.12.0). That's heard only with AudioMuse-AI's container on your network: `network_mode: host` on the flask container, or a macvlan network. On Docker's usual network the announcement stays inside Docker, so there, or if it's not on port 8000, type its address under **Get the DJ → AudioMuse-AI Address**: its machine's IP address or name with the port, as `nas.local:8000`. It can be changed later under **Settings → Radio & Autoplay → AudioMuse-AI Address**, as after moving AudioMuse-AI to another machine.
 - **"AudioMuse-AI didn't answer."** Check that it's running and that port 8000 is published (see What you need), then type its address as above.
 - **You sign in to your music server with an https address** (as `https://music.example.com`): at home, Audity tries that name's home address on port 8000 where your network answers the name with one, and otherwise the https address itself, which needs the one proxy rule under Away from home. Or type AudioMuse-AI's home address, as above.
 - **"AudioMuse-AI can't reach your Navidrome (or Jellyfin, or Plex) at the address it has saved."** In AudioMuse-AI's settings, give your music server's network address: its machine's IP address or name with the port, as `http://nas.local:4533`. Inside Docker, `localhost` is AudioMuse-AI's own container, not your server.
@@ -49,7 +100,7 @@ The plugin is what runs inside AudioMuse-AI: the app's sign-in, what the DJ reme
 
 - **Says the DJ's lines from Theo's bank:** about 246,500 sentences made ahead with Qwen3-TTS (Apache-2.0), each a clip, so most lines are ready at once. Only what the bank can't have, the names of songs, artists and albums most of all, is said on your server's processor by [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (Kyutai; code MIT, weights CC-BY-4.0), its weights trained further on Theo's voice and its decoder retrained on his sentences, in Theo's voice, in about a second. A line waits a few seconds at most for its names, then goes without them, so the DJ never waits.
 - **Reads what you ask the DJ, on your server,** for the Audity builds that send it (since 1.8.0): your words against your own library (play something, starting with a song, no more or less of something, more like this, something different, your most played, new releases, deep cuts, throwbacks), with no language model on the server or the phone. A mood that names nothing ("something chill for a rainy night") also goes to AudioMuse-AI's own text search, where CLAP is on in its settings and your library has been analyzed with it. The next songs' names are said ahead, so the DJ's lines come back at once. Since 1.10.0, a request names what it names, whole (a song by its exact title, an album, an artist), says where it goes (now, after the song on, or into your queue), and is read for what it asks beside the names: what the music is for, your own listening, an artist's newest, first or best, the song on, a question about it, and names misheard. Since 1.11.0, a name misspelled or misheard is the one in your library it's closest to, an artist, an album, a song or a genre, with what's spelled right first; and since 1.10.1, a kind of music asked for in the plural is your genre of it. Since 1.15.0, an artist asked for alone ("Michael Jackson") plays only that artist, set after set, in Audity from build 35 on, while "and similar", "artists like Prince" or "Steely Dan radio" brings in others like them; and names written with symbols or numbers for letters (P!nk, Ke$ha, deadmau5), letters said one by one (INXS, U2, R.E.M.), letters like Ø, and a name a letter off from an ordinary word (The Weeknd) are found in your whole library, by rules, never a list of names. Since 1.18.0, what a request says its music is ("movie hits from the 80s") is found from your own library's tags, not a list of words; "something I like", "something I haven't played" and "recently played" are read; and, in Audity from the build after 45, when you played it ("music I heard last October") and several things asked at once, each in its turn. Since 1.19.0, in Audity from build 46, what your tags say: a song's length ("songs under three minutes"), its tempo, who made it ("produced by Quincy Jones", "featuring Drake"), live, acoustic or remixed versions, your stars, an instrument your credits name, and soundtracks by what their albums say they're from ("movie soundtracks from the 80s"), or none of those ("keep it clean", "no live versions"); and things to do rather than to play: skip, go back, start over, pause, talk less or more, a favorite or not, stars, "don't play this again", or the DJ off. Since 1.23.0, which part of an artist's career you ask for ("their early stuff", "late Steely Dan"), by the years of their own albums in your library; what the music's for however it's said ("songs for when it's raining", "music for working out", "something to fall asleep to"), which plays by how it should feel without CLAP too; and "this whole album". Since 1.24.0, a song asked for the end of the set ("end with Blue in Green", "save Save the Last Dance for Me for last"), long requests of many parts read part by part, and songs named a small word off or with their words swapped ("blue is green").
-- **Thinks where you choose (Theo's Brain):** **Built-in**, on this server alone: every line of Theo's written and heard ahead, from his bank. Or **AI Hub** (preview): Theo's own chat model, on a machine on your network, picks what plays and writes each line on the spot. It's a small model made for this DJ alone, and since 1.35.0 it's the only one AI Hub uses. It's asked two short things: what to play, from what the plugin finds in your music for your words, and what to say, from a few short notes. Audity Hub says the line in Theo's own voice. Every name and number Theo says must come from your music or your own words, or the line is written again. On the plugin's page: type the hub's address and press **Find**, then **Test**, **Save**, and **Try a Request**, which asks it as an account's app would, shows what it would play and how long it took, and plays Theo's line. **Theo's Last Lines** show how long each took. The hub holds its models only while a DJ session is on: they load as the DJ comes on, and turning the DJ off frees the hub's memory. Theo's lines are passed on as they're said, for Audity builds that play them that way, and a line the app is waiting on goes first. What you say to the DJ is heard by the hub's Whisper, given your artists' names. Nothing switches by itself: if the hub stops answering, Audity says so.
+- **Thinks where you choose (Theo's Brain):** Built-in, on this server alone, or AI Hub, with a chat model made for this DJ alone. That model is asked two short things: what to play, from what the plugin finds in your music for your words, and what to say, from a few short notes. Every name and number Theo says must come from your music or your own words, or the line is written again. The plugin's page has **Try Theo**, which asks him as your app would, shows what it would play and plays his line, and **Theo's Last Lines**, with what each one answered.
 - **Hears what you say to the DJ, on your server** (since 1.14.0, for Audity from build 28 on): Audity sends what its mic heard to your server, where [Whisper](https://github.com/openai/whisper) (OpenAI, MIT; its small English model, run by faster-whisper on CTranslate2) hears it, with your most played artists' names, so a request is heard the same from every iPhone, iPad and Mac, and your library's names as you say them. It takes one to three seconds on a processor. Where Whisper isn't in yet, Audity hears on the device as before.
 - **Theo** was designed from a written description, so his isn't a real person's voice. His bank, and on an AI hub his own voice trained from it, are the DJ's only voice.
 - **Remembers what the DJ said and played** for each account, so the DJ on one device knows what another played this week.
@@ -76,6 +127,7 @@ The plugin is what runs inside AudioMuse-AI: the app's sign-in, what the DJ reme
 - **Looked up on your server:** your library's artists, and when their albums came out, in the artists' facts, the MusicBrainz recording IDs your songs' tags carry (whether a song is a cover or from a soundtrack), and each song's pace, key, energy and moods in AudioMuse-AI's own analysis of your music.
 - **What you say to the DJ** (since 1.14.0) comes from Audity to your server only, and is heard there. The sound isn't kept, and the log notes only how long it was and how long it took to hear.
 - **With AI Hub on** (since 1.27.0, only once an admin saves it): what you ask, what the plugin finds in your music for it, what's on, and a few notes on what you've been playing go to Theo's model at the address saved on the plugin's page, and Theo's lines to Audity Hub's. Since 1.29.0, with Audity Hub 1.2.0, what you say to the DJ (the recording, and the artists' names it may say) goes to Audity Hub's Whisper too, to be heard there instead of on this server. Pick machines on your own network to keep it all at home. With Built-in, nothing goes to either.
+- **With AI Hub on**, the plugin looks at this repository's `theo.json` for newer releases of Theo's models (since 1.36.0): at most once an hour while the DJ's in use, and when you press **Check for Updates**. Nothing of yours is sent with it.
 - **Nothing is sent anywhere else.** The DJ engine comes down when the plugin first starts (about 300 KB, checked against its SHA-256). The voice's download comes only when an admin starts it: PyTorch for processors, Pocket TTS, Whisper's runtime and the Python packages they need, all at fixed versions, and the weights, the bank, the artists' facts and Whisper from this repository's releases (Hugging Face only if GitHub can't be reached), each file checked against its SHA-256.
 
 ## Settings
@@ -107,7 +159,9 @@ The first is nginx and the second is Caddy, with `audiomuse` standing for AudioM
 
 **If the download ever asks for a Hugging Face token,** GitHub couldn't be reached, so it went to Hugging Face, where Kyutai's weights are free but only for an account that has accepted their terms. Make a free account at huggingface.co, accept the terms on [kyutai/pocket-tts](https://huggingface.co/kyutai/pocket-tts), create a **Read** token under Settings → Access Tokens, paste it in the box on the plugin's page, and tap **Download the Voice** again. The token is used for that download only and isn't kept.
 
-## Updating
+## What's new
+
+**Updating from 1.35.1:** the plugin fetches its new engine (about 310 KB) by itself. Its page is new, and sets up either Built-in or AI Hub a step at a time. If you use AI Hub, install [Audity Hub 1.5.0](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/hub-1.5.0) over the one on its machine once, before or after this plugin (**Show Me How** on the page has the command). From then on Theo's model and voice update by themselves, or when you press **Check for Updates** on the page. Until then everything goes on as it was. A song Theo names is always the one that plays, who it's by is always said, and he no longer gives another song as the reason for the one you asked for.
 
 **Updating from 1.35.0:** nothing to download by hand, and nothing to do on AI Hub's machine: the plugin fetches its new engine (306 KB) by itself. A song, an album or an artist you ask to hear plays right away, however you put it, and the first request after an update or a restart is quicker. With AI Hub, an artist you ask for mostly starts with a song of theirs you play, and Theo says you've had a lot of someone on only when they're among your most played artists this month.
 
