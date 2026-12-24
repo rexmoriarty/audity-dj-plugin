@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.38.0",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo knows more about what he's putting on, and has a new model taught with it. He's told how each song sounds, by AudioMuse-AI's own analysis, instead of guessing at it. He carries on with an artist who's already on rather than introducing them again, knows when you've asked to stay with somebody or when others are mixed in, and doesn't take a whole mood for the kind of music its first song is. If part of what you ask for isn't in your music, he says so by name and plays the rest. New ways to ask: \"Queen and others like them\", \"is there any ABBA? if not, put on Queen\", \"something from Phrenology by The Roots\", \"what I was playing the other day\". Your AI hub gets the new model by itself with Audity Hub 1.5.0, while no DJ is on; until it's there, the one you have goes on. The DJ engine updates itself to audity-dj-engine-1.34.0",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.38.0.zip",
+      "checksum": "1c0c6a2cfb7f99f0db1d95669213e365"
+    },
+    {
       "version": "1.37.2",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): asked for orchestral music, Theo starts with an orchestra, not a piano on its own, and he only names instruments he knows are in the music. He no longer talks about a song you left paused as if you were listening to it, or gives the last artist as who the next song is by. He can also answer about your queue (what's next, who added it, how long is left, shuffle and repeat), once your Audity app sends it, which it doesn't yet. No new model, and nothing to do on your AI hub. The DJ engine updates itself to audity-dj-engine-1.33.2",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.37.2.zip",
-      "checksum": "1dfeda41ec05e57d2d6275a647a60652"
+      "imageUrl": ""
     },
     {
       "version": "1.37.1",
