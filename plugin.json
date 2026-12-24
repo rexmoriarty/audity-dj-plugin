@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.37.0",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo has a new model, taught again for longer, warmer lines and for far more of what you can ask him. Music by your listening (\"the Carly Rae Jepsen song I've played most this month\", \"a Queen song I haven't heard in a while\"). Several things at once, each in its place (\"play Bohemian Rhapsody, Paranoid next, some Miles Davis in the queue, and end with Come Fly With Me\"). The longest, the newest or the first of something, or all of it but one song or album. Questions about your listening and your music (\"what have I played most this week?\", \"what year is this from?\"), beside a song or on their own. What he can't do from there, like turning the volume up, he says he can't, and does the rest. Your AI hub gets the new model by itself with Audity Hub 1.5.0, while no DJ is on; until it's there, the one you have goes on. The DJ engine updates itself to audity-dj-engine-1.33.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.37.0.zip",
+      "checksum": "2e400db63a2877fb4bd8f31b997b34e0"
+    },
+    {
       "version": "1.36.0",
       "min_core_version": "3.7.0",
       "changelog": "There's a new page, with one thing to do at a time: it says whether Theo's ready and what to do next, Built-in and AI Hub are two choices side by side, and AI Hub is set up in three steps, with the command for a Mac or for Linux to copy. Theo's Last Lines show what each one answered and what it plays. AI Hub (preview): Theo's model and voice update by themselves now, or when you press Check for Updates on the page, with nothing to install again. For that, install Audity Hub 1.5.0 over the one you have once; until then it goes on as it was. A song Theo names is always the one that plays (\"that one Carly Rae Jepsen song I keep coming back to\" named one and played another). He says who a song's by. He no longer gives another song as the reason for the one you asked for, and says something's been on a lot only when it has. The DJ engine updates itself to audity-dj-engine-1.32.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.36.0.zip",
-      "checksum": "cb04ff9fd1f8413ea6750300ff247dfd"
+      "imageUrl": ""
     },
     {
       "version": "1.35.1",
