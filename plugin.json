@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.37.1",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo says hello as himself now and then (\"Hey, it's Theo. Hope your evening's going well.\"), the first time he's on in a day, or after a while away; never the same way every time. A set is no longer called all one kind of music because its first song is. He opens a set with something to say, not only \"Morning.\" or the decade it's from, and the time of day he says is the time it is. No new model, and nothing to do on your AI hub. The DJ engine updates itself to audity-dj-engine-1.33.1",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.37.1.zip",
+      "checksum": "88c789c2db2f53a1eda46b078a5f26f3"
+    },
+    {
       "version": "1.37.0",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo has a new model, taught again for longer, warmer lines and for far more of what you can ask him. Music by your listening (\"the Carly Rae Jepsen song I've played most this month\", \"a Queen song I haven't heard in a while\"). Several things at once, each in its place (\"play Bohemian Rhapsody, Paranoid next, some Miles Davis in the queue, and end with Come Fly With Me\"). The longest, the newest or the first of something, or all of it but one song or album. Questions about your listening and your music (\"what have I played most this week?\", \"what year is this from?\"), beside a song or on their own. What he can't do from there, like turning the volume up, he says he can't, and does the rest. Your AI hub gets the new model by itself with Audity Hub 1.5.0, while no DJ is on; until it's there, the one you have goes on. The DJ engine updates itself to audity-dj-engine-1.33.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.37.0.zip",
-      "checksum": "2e400db63a2877fb4bd8f31b997b34e0"
+      "imageUrl": ""
     },
     {
       "version": "1.36.0",
