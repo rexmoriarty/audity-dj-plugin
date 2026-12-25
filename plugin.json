@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.39.1",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo follows you when you change your mind in the same breath (\"play this, then that, actually start with that\"). What he says of how a song sounds, who plays on it or where it was made has to be in what he knows, or the line is written again. Every story of his was held against its article again, and the loose ones were told anew or left out, and a bonus song on a reissue is no longer said to be from the old album or its year. On a day like Christmas he wishes you well once, in the first line you hear. He no longer says he doesn't know what he's been told, or offers to play what isn't coming. A file that names no artist isn't spoken of as somebody. Press Update the Voice for the corrected fact sheet; your AI hub gets his new model by itself with Audity Hub 1.5.0, and until it's there the one you have goes on. The DJ engine updates itself to audity-dj-engine-1.35.1",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.39.1.zip",
+      "checksum": "9d755f8a2b217e93bbf8381431fefabd"
+    },
+    {
       "version": "1.39.0",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): the DJ's biggest round yet. Theo answers from one fact sheet and nothing else: who wrote a song, produced it, played on it, whether it's a cover, what it samples, where it was recorded, which album it's off. He has short true stories from Wikipedia to bring music in with, never the same one twice in half a year. You can go back to anything you asked for in the session (\"go back to that jazz from earlier\"), tell him what you never want to hear, or want less of, for good or for now, and take it back; it's all listed on this page with a button to undo each. \"Play Christmas music\" no longer finds nothing when your phone was only out of reach for a moment (with the next Audity app). His new model is drier and funnier, and understands more ways of asking. Press Update the Voice for the new fact sheet; your AI hub gets the new model by itself with Audity Hub 1.5.0, and until it's there the one you have goes on. The DJ engine updates itself to audity-dj-engine-1.35.0",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.39.0.zip",
-      "checksum": "617badf62d1f05d89502d830a50248ee"
+      "imageUrl": ""
     },
     {
       "version": "1.38.0",
