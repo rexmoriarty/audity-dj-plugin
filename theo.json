@@ -2,5 +2,6 @@
   {"release": "theo-brain-1", "manifest": "8c34afdb00b5c6e06224d1d289207b4b4bbbc2846ddff0a6ccdb021c349a433b", "asks": 1},
   {"release": "theo-brain-3", "manifest": "1601ad9ec2686b231db80ee9e64b2e920d1b8aaf42eb76859b0c9cc9fef5d3ea", "asks": 2},
   {"release": "theo-brain-2", "manifest": "23ba010f95cfaecf9854665b49e9db7309d16e2ca297560e77cdeb13b35f66e4", "asks": 2},
+  {"release": "theo-brain-4", "manifest": "98fd7b2c62b4f4a17931536a770c87f64a0508422d214a6bfb062c3e85876e85", "asks": 3},
   {"release": "theo-voice-1", "manifest": "ba94f5e20f89e42e50b1fe7495601afce645a278d69e4794d8d7727d4c81e636", "asks": 1}
 ]}

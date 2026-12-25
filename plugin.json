@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.39.0",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): the DJ's biggest round yet. Theo answers from one fact sheet and nothing else: who wrote a song, produced it, played on it, whether it's a cover, what it samples, where it was recorded, which album it's off. He has short true stories from Wikipedia to bring music in with, never the same one twice in half a year. You can go back to anything you asked for in the session (\"go back to that jazz from earlier\"), tell him what you never want to hear, or want less of, for good or for now, and take it back; it's all listed on this page with a button to undo each. \"Play Christmas music\" no longer finds nothing when your phone was only out of reach for a moment (with the next Audity app). His new model is drier and funnier, and understands more ways of asking. Press Update the Voice for the new fact sheet; your AI hub gets the new model by itself with Audity Hub 1.5.0, and until it's there the one you have goes on. The DJ engine updates itself to audity-dj-engine-1.35.0",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.39.0.zip",
+      "checksum": "617badf62d1f05d89502d830a50248ee"
+    },
+    {
       "version": "1.38.0",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo knows more about what he's putting on, and has a new model taught with it. He's told how each song sounds, by AudioMuse-AI's own analysis, instead of guessing at it. He carries on with an artist who's already on rather than introducing them again, knows when you've asked to stay with somebody or when others are mixed in, and doesn't take a whole mood for the kind of music its first song is. If part of what you ask for isn't in your music, he says so by name and plays the rest. New ways to ask: \"Queen and others like them\", \"is there any ABBA? if not, put on Queen\", \"something from Phrenology by The Roots\", \"what I was playing the other day\". Your AI hub gets the new model by itself with Audity Hub 1.5.0, while no DJ is on; until it's there, the one you have goes on. The DJ engine updates itself to audity-dj-engine-1.34.0",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.38.0.zip",
-      "checksum": "1c0c6a2cfb7f99f0db1d95669213e365"
+      "imageUrl": ""
     },
     {
       "version": "1.37.2",
