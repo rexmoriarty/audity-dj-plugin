@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.41.1",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo finds more artists in his music encyclopedia. Tchaikovsky, Prokofiev, Rachmaninoff, The Jackson 5, T.I., Nelly and hundreds of others were there but not found by the names most people's music has them under, and a few names led to somebody else. He no longer says the singer wrote a song that somebody else wrote, calls singers by the name they go by when they wrote it themselves, and when he's made something up in every try at a line, that part is left out. Press Update the Voice for the new encyclopedia (about 600 MB to download, 1.6 GB on the server's disk; the old one is removed). From an earlier version, this one update covers 1.41.0's too. The DJ engine updates itself to audity-dj-engine-1.37.1",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.41.1.zip",
+      "checksum": "2c275fc295762f21f7a3f237c1103e13"
+    },
+    {
       "version": "1.41.0",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo now has one big music encyclopedia to talk from, 83,797 songs, 86,316 albums and 97,440 artists, in place of a sentence or two on 5,369 songs. It's all on your server, and nothing is looked up online. He's a friendlier host, too: he talks to you more like somebody who knows you and loves this stuff, and he no longer gives you the album as the only thing he has to say. A song asked for by its name alone, even one that sounds like a sentence (\"I guess that's why they call it the blues\"), is played. Asked for a song's story, he has far more of them, and where there's none he tells what he does know. He can answer more about what's on: how high it got, what it won, films it's been in, whether the band's still together. Press Update the Voice for the new encyclopedia (about 600 MB to download, 1.6 GB on the server's disk; the old one is removed). His new model reaches the AI Hub's machine by itself. The DJ engine updates itself to audity-dj-engine-1.37.0",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.41.0.zip",
-      "checksum": "6b8432fa6a9d3b6d592457cc5b563729"
+      "imageUrl": ""
     },
     {
       "version": "1.40.0",
