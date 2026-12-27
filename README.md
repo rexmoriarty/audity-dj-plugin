@@ -11,16 +11,17 @@ Theo, the DJ, has two brains to choose from, on the plugin's page. You can switc
 | **Runs on** | your server, alone | your server, with a Mac or a PC with an NVIDIA card on your network |
 | **What Theo says** | lines recorded ahead, about 256,700 of them | every line written on the spot, about your own listening |
 | **What you can ask for** | a song, an artist, an album, a genre, a decade, a mood | the same, and very specific requests |
-| **To set it up** | the four steps under [Install](#install) | the same four steps, then [AI Hub](#ai-hub) |
+| **Downloads to your server** | about 4.7 GB, 7 GB on disk | about 0.6 GB, 1.6 GB on disk |
+| **To set it up** | the four steps under [Install](#install) | the same steps, with [AI Hub](#ai-hub) as step 2 |
 
-Start with Built-in: AI Hub is set up on top of it, and needs the same download.
+Each downloads only what it needs, so AI Hub works without Built-in's voice on your server. Not sure? Start with Built-in: it needs no other machine.
 
 ## What you need
 
 - **[AudioMuse-AI](https://github.com/NeptuneHub/AudioMuse-AI) 3.7.0 or later**, running and connected to your Navidrome, Jellyfin or Plex. Its own README covers installing it, most often with Docker Compose.
 - **AudioMuse-AI's port 8000 open on your home network**, as its compose file publishes it (`ports: - "8000:8000"` on the flask container), so your phone can reach it. Audity looks for it at your music server's address on that port. If it's on another machine or port, you type its address in Audity (below).
 - **Audity on your iPhone or iPad (iOS 27 or later), signed in to the same music server** AudioMuse-AI is connected to. The DJ uses the account Audity already signs in with; there's nothing more to sign in to.
-- **On the server:** about 7 GB of disk and up to 1.6 GB of memory once the voice is in (about 8 GB free while it first downloads), and the internet while it downloads (from github.com, pypi.org and download.pytorch.org).
+- **On the server:** for Built-in, about 7 GB of disk and up to 1.6 GB of memory once the voice is in (about 8 GB free while it first downloads); for AI Hub, about 1.6 GB of disk (2.5 GB free while it downloads) and little memory. Either way, the internet while it downloads (from github.com, pypi.org and download.pytorch.org).
 
 ## Install
 
@@ -31,11 +32,11 @@ Start with Built-in: AI Hub is set up on top of it, and needs the same download.
    ```
 
    Then under **Manage Plugins**, install **Audity DJ** and tap **Apply now (restart)**.
-2. **Download the voice.** Open **Audity DJ** in AudioMuse-AI's menu and tap **Download the Voice**. It's about 7 GB on disk, once, and it goes on if you close the page. An admin of your music server can start it from Audity too, under the DJ's switch.
+2. **Choose how Theo runs.** Open **Audity DJ** in AudioMuse-AI's menu. For Built-in, tap **Download Built-in**: it's about 7 GB on disk, once, and it goes on if you close the page. For AI Hub, pick it there and follow [its own steps](#ai-hub) instead. An admin of your music server can start Built-in's download from Audity too, under the DJ's switch.
 3. **Let Audity find it.** In Audity, open **Settings → Radio & Autoplay**. The DJ's switch shows there by itself. The first time, Audity asks to find devices on your local network: allow it, or it can't reach your server at home.
 4. **Play it.** In Audity, open **Stations** and play **DJ**.
 
-That's Built-in, ready to use. For AI Hub, go on to the next part.
+The next part is only for AI Hub.
 
 ## AI Hub
 
@@ -62,12 +63,14 @@ AI Hub gives Theo a chat model of his own, on a machine on your network. A progr
 
 **2. Find it.** On the plugin's page in AudioMuse-AI, under **Theo's Brain**, pick **AI Hub**, type that machine's IP address and press **Find**. If AudioMuse-AI runs on the same machine, leave the address empty.
 
-**3. Turn it on.** Press **Test and Turn On**. It checks that Theo writes, picks a song and talks from there, and only then turns AI Hub on. If something doesn't pass, it says what, and Built-in goes on.
+**3. Turn it on.** Press **Test and Turn On**. It checks that Theo writes, picks a song and talks from there, and only then turns AI Hub on. If something doesn't pass, it says what, and nothing changes. Once it's on, what Theo knows of the music (0.6 GB) downloads to your server by itself.
 
 **Good to know**
 
 - Theo's models are in that machine's memory only while someone has the DJ on: his chat model takes about 6 GB, and his voice and hearing about 6 GB more.
-- If that machine is off, Theo says so in Audity. Built-in doesn't take over by itself; you can switch back on the plugin's page.
+- If that machine is off, Theo says so in Audity. Built-in doesn't take over by itself; you can switch on the plugin's page, once its voice is downloaded.
+- **Built-in's voice on your server isn't used** while AI Hub is on, and isn't held in memory. The plugin's page has **Remove It** beside it, for its room on the disk back.
+- **Audity Hub itself** is updated by running its installer again. The plugin's page says which one is running, and when a newer one is out.
 - **Theo stays up to date.** When there's a newer model or voice, the hub downloads it from this repository's releases, checks every file, and changes over while no one has the DJ on. The plugin's page shows how far along it is, and **Check for Updates** there looks right away. There's nothing to install again. It never touches your other models in Ollama, or Ollama's settings. To turn that off, install it with `AUDITY_HUB_UPDATES=off`.
 - **Nothing found?** Check the address, that the machine is on and awake, and that its firewall lets your server reach ports 8000 (Audity Hub) and 11434 (Ollama).
 
@@ -92,7 +95,7 @@ Audity says why on the DJ's pages, in Settings → Radio & Autoplay. By what it 
 - **"Audity DJ on your server turned down your sign-in."** AudioMuse-AI is connected to another music server than the one Audity is signed in to. Connect it to the same one, in its settings.
 - **"Audity isn't allowed on your local network."** Turn on Local Network for Audity in iPhone Settings → Apps → Audity.
 - **"That isn't an address Audity can read."** Type its machine's IP address or name with the port, as `nas.local:8000` or `http://nas.local:8000`.
-- **The voice didn't download.** The plugin's page in AudioMuse-AI says which step failed and, since 1.12.0, what the download said last. Most often the server couldn't reach github.com, pypi.org or download.pytorch.org; tap **Download the Voice** again once it can. The steps are written to `download.log` in the plugin's files folder, inside AudioMuse-AI's container.
+- **The voice didn't download.** The plugin's page in AudioMuse-AI says which step failed and, since 1.12.0, what the download said last. Most often the server couldn't reach github.com, pypi.org or download.pytorch.org; tap **Try Again** once it can. The steps are written to `download.log` in the plugin's files folder, inside AudioMuse-AI's container.
 
 ## What it does
 
@@ -110,8 +113,8 @@ The plugin is what runs inside AudioMuse-AI: the app's sign-in, what the DJ reme
 
 ## What it takes
 
-- **Disk:** about 7 GB once the voice is downloaded, Theo's bank 3.7 GB of it, the fact sheet about 1.6 GB, its Python packages about 1.1 GB and Whisper about 0.5 GB.
-- **Memory:** about 1.6 GB, Whisper up to 0.8 GB of it. Once they're downloaded, the voice and Whisper stay loaded, so the DJ is ready the moment you start it.
+- **Disk:** with AI Hub alone, about 1.6 GB, the fact sheet. With Built-in, about 7 GB once the voice is downloaded, Theo's bank 3.7 GB of it, the fact sheet about 1.6 GB, its Python packages about 1.1 GB and Whisper about 0.5 GB.
+- **Memory:** with Built-in, about 1.6 GB, Whisper up to 0.8 GB of it. Once they're downloaded, the voice and Whisper stay loaded, so the DJ is ready the moment you start it.
 - **Processor:** 1 thread while it speaks, and half its threads, 4 at most, while it hears what you say. A line of the bank's sentences alone is ready at once; one with a name in about a second on a desktop processor.
 
 ## Sign-in and privacy
@@ -129,7 +132,7 @@ The plugin is what runs inside AudioMuse-AI: the app's sign-in, what the DJ reme
 - **What you say to the DJ** (since 1.14.0) comes from Audity to your server only, and is heard there. The sound isn't kept, and the log notes only how long it was and how long it took to hear.
 - **With AI Hub on** (since 1.27.0, only once an admin saves it): what you ask, what the plugin finds in your music for it, what's on, and a few notes on what you've been playing go to Theo's model at the address saved on the plugin's page, and Theo's lines to Audity Hub's. Since 1.29.0, with Audity Hub 1.2.0, what you say to the DJ (the recording, and the artists' names it may say) goes to Audity Hub's Whisper too, to be heard there instead of on this server. Pick machines on your own network to keep it all at home. With Built-in, nothing goes to either.
 - **With AI Hub on**, the plugin looks at this repository's `theo.json` for newer releases of Theo's models (since 1.36.0): at most once an hour while the DJ's in use, and when you press **Check for Updates**. Nothing of yours is sent with it.
-- **Nothing is sent anywhere else.** The DJ engine comes down when the plugin first starts (about 412 KB, checked against its SHA-256). The voice's download comes only when an admin starts it: PyTorch for processors, Pocket TTS, Whisper's runtime and the Python packages they need, all at fixed versions, and the bank, the artists' facts and Whisper from this repository's releases (Hugging Face only if GitHub can't be reached), each file checked against its SHA-256.
+- **Nothing is sent anywhere else.** The DJ engine comes down when the plugin first starts (about 414 KB, checked against its SHA-256). With AI Hub, the artists' facts come down as an admin turns it on, and nothing else. The voice's download, for Built-in, comes only when an admin starts it: PyTorch for processors, Pocket TTS, Whisper's runtime and the Python packages they need, all at fixed versions, and the bank, the artists' facts and Whisper from this repository's releases (Hugging Face only if GitHub can't be reached), each file checked against its SHA-256.
 
 ## Settings
 
@@ -156,9 +159,11 @@ The first is nginx and the second is Caddy, with `audiomuse` standing for AudioM
 
 ## Where the downloads come from
 
-**No Hugging Face account is needed.** The files come from this repository's own releases: [audity-dj-engine-1.39.0](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/audity-dj-engine-1.39.0), the DJ itself; [pocket-tts-1](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/pocket-tts-1), [Pocket TTS](https://github.com/kyutai-labs/pocket-tts)'s English tokenizer by [Kyutai](https://kyutai.org), unchanged, under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); [bank-theo-v4](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/bank-theo-v4), Theo's bank, in two parts, with the voice for names: Pocket TTS's English weights trained further on Theo's voice, and its decoder retrained on his sentences, under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); and [artist-facts-7](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/artist-facts-7), the fact sheet, made from [MusicBrainz](https://musicbrainz.org)'s data under [CC0](https://musicbrainz.org/doc/About/Data_License), with pages on songs, albums and artists shortened and lightly reworded from [Wikipedia](https://en.wikipedia.org)'s articles under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); and [whisper-small-en-1](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/whisper-small-en-1), [Whisper](https://github.com/openai/whisper) small.en by OpenAI, converted for CTranslate2 in 8 bits, under the MIT License.
+**No Hugging Face account is needed.** The files come from this repository's own releases: [audity-dj-engine-1.40.0](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/audity-dj-engine-1.40.0), the DJ itself; [pocket-tts-1](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/pocket-tts-1), [Pocket TTS](https://github.com/kyutai-labs/pocket-tts)'s English tokenizer by [Kyutai](https://kyutai.org), unchanged, under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); [bank-theo-v4](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/bank-theo-v4), Theo's bank, in two parts, with the voice for names: Pocket TTS's English weights trained further on Theo's voice, and its decoder retrained on his sentences, under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); and [artist-facts-7](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/artist-facts-7), the fact sheet, made from [MusicBrainz](https://musicbrainz.org)'s data under [CC0](https://musicbrainz.org/doc/About/Data_License), with pages on songs, albums and artists shortened and lightly reworded from [Wikipedia](https://en.wikipedia.org)'s articles under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); and [whisper-small-en-1](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/whisper-small-en-1), [Whisper](https://github.com/openai/whisper) small.en by OpenAI, converted for CTranslate2 in 8 bits, under the MIT License.
 
 ## What's new
+
+**Updating from 1.43.0:** nothing to press. The plugin fetches its new engine (414 KB) by itself. If you use AI Hub, Built-in's voice isn't held in your server's memory any more, and you can take it off the disk with **Remove It** on the plugin's page (about 5 GB).
 
 **Updating from 1.41.1:** press **Update the Voice** on the plugin's page once: it brings Theo's bank at a third of the size (3.5 GB to download; it needs about 6 GB free while it's under way, and gives about 9 GB back once the old one is removed). Theo keeps talking from the bank he has until then. The plugin fetches its new engine (412 KB) by itself. With AI Hub, Theo's new model reaches its machine by itself while the DJ is off: he keeps it quick unless he has a story worth the time, remembers what he's told you, and tells you again when you ask ("what did you just say?", "what did you tell me about Queen?"). If AI Hub is on a Mac, run [Audity Hub's installer](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/hub-1.5.1) there once more: it puts right requests by voice that got no answer. From an earlier version, this one update covers them all.
 

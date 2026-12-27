@@ -2,19 +2,25 @@
   "id": "audity_dj",
   "name": "Audity DJ",
   "author": "Audity",
-  "description": "A talking DJ for the Audity music app, for Navidrome, Jellyfin or Plex: it picks songs from your library and introduces them between songs, like a radio host, in a voice made on this server. After installing, download the voice once from this plugin's page or from Audity.",
+  "description": "A talking DJ for the Audity music app, for Navidrome, Jellyfin or Plex: it picks songs from your library and introduces them between songs, like a radio host, in his own voice. After installing, open this plugin's page and choose how he runs: on this server alone, or with a Mac or PC on your network.",
   "targets": [
     "flask"
   ],
   "requirements": [],
   "versions": [
     {
+      "version": "1.44.0",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview) no longer needs Built-in's voice on your server. Choose AI Hub on a new server and Theo is ready as soon as it's on: the only thing that downloads here is what he knows of the music, 0.6 GB (1.6 GB on disk), by itself, where all of Built-in, about 7 GB, had to come first. Choose Built-in and everything is as it was, one download.\n\nIf you use AI Hub already, Built-in's voice isn't loaded into this server's memory any more, 0.8 GB or more of it. It takes about 5 GB of disk too: this plugin's page now has Remove It beside it. You can switch at any time; Built-in is downloaded only when you ask for it, and Theo goes on talking from AI Hub meanwhile. A newer bank is offered only while Built-in is on.\n\nThe page also says which Audity Hub is running on the other machine, and says so when a newer one is out, with how to get it. The DJ engine updates itself to audity-dj-engine-1.40.0. There's nothing to press and no app update needed.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.44.0.zip",
+      "checksum": "c33bfb197804bf8ea4ffb5351427b9e4"
+    },
+    {
       "version": "1.43.0",
       "min_core_version": "3.7.0",
       "changelog": "The Built-in DJ takes far less room: about 7 GB on your server, where it took about 13. Theo's bank is all there, every one of its 256,678 sentences, made again from the original recordings at a third of the size. Names of songs and artists come a third sooner, and he holds about a quarter less memory. Press Update the Voice once: 3.5 GB to download, with Theo talking from the bank he has until it's in, and the old one removed after. It needs about 6 GB free while it does.\n\nAI Hub (preview): Theo knows when to tell you something, and when to just put the music on. His lines are quicker unless he has a story worth the time, and he leaves out what you'd know already, like a band having written its own song. He remembers what he's told you, since the DJ came on and on other days, so he doesn't tell it twice. Missed something? Ask him \"what did you just say?\" or \"what did you tell me about Fleetwood Mac?\". He knows what he's played for you earlier today or yesterday, too. Ask for some of an album, or all of it, and the song he says it starts with is the one that plays; \"play the rest of this album\" goes on from the song after this one. What somebody else did for a song isn't told as the singer's doing, and a story nobody's sure of is told that way. The DJ engine updates itself to audity-dj-engine-1.39.0, and Theo's new model reaches AI Hub's machine by itself while the DJ is off. If AI Hub is on a Mac, run Audity Hub's installer there once more (1.5.1): it puts right requests by voice that got no answer",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.43.0.zip",
-      "checksum": "b4754875590f8c5599cdb950e8679528"
+      "imageUrl": ""
     },
     {
       "version": "1.41.1",
