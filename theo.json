@@ -7,4 +7,5 @@
   {"release": "theo-brain-6", "manifest": "70510256b64441ef3ba3343391d3707cebb630bdd4f203951892cbf06b94242b", "asks": 4},
   {"release": "theo-brain-7", "manifest": "676e0933a2cfbb9ee8bb3f94e1a43884edfae587bed380ee4e651bc6b1c87032", "asks": 5},
   {"release": "theo-voice-1", "manifest": "ba94f5e20f89e42e50b1fe7495601afce645a278d69e4794d8d7727d4c81e636", "asks": 1}
-]}
+],
+"hub": {"release": "hub-1.6.0", "manifest": "e904ca475e5f4921c64a39e179943a385bd23d478d34e2cc6efcf2caca834959"}}

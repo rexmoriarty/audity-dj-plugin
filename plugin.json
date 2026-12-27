@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.45.0",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Audity Hub, the program on your Mac or PC, can now update itself, as it already did with Theo's model and voice. Run its installer there one last time to get Audity Hub 1.6.0; this plugin's page shows how. After that there's nothing to run again.\n\nWhen a newer Audity Hub is out, the one that's running gets it from Audity's own releases, checks that it's whole, and tries it out beside itself: Theo says a line, and it has to be heard. It takes over only while the DJ's off, and the hub is away for a moment as it does. If the new one doesn't start on that machine, the one before it goes on by itself, and this page says so. The page shows how far along it is.\n\nInstalled with AUDITY_HUB_UPDATES=off, the hub stays as it is, and so do Theo's model and voice. On a PC with an NVIDIA card, a new version that needs other packages still takes its installer, and the page says that too.\n\nBuilt-in is as it was. The DJ engine updates itself to audity-dj-engine-1.41.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.45.0.zip",
+      "checksum": "e18068bc864541bced296095b7dfc7da"
+    },
+    {
       "version": "1.44.0",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview) no longer needs Built-in's voice on your server. Choose AI Hub on a new server and Theo is ready as soon as it's on: the only thing that downloads here is what he knows of the music, 0.6 GB (1.6 GB on disk), by itself, where all of Built-in, about 7 GB, had to come first. Choose Built-in and everything is as it was, one download.\n\nIf you use AI Hub already, Built-in's voice isn't loaded into this server's memory any more, 0.8 GB or more of it. It takes about 5 GB of disk too: this plugin's page now has Remove It beside it. You can switch at any time; Built-in is downloaded only when you ask for it, and Theo goes on talking from AI Hub meanwhile. A newer bank is offered only while Built-in is on.\n\nThe page also says which Audity Hub is running on the other machine, and says so when a newer one is out, with how to get it. The DJ engine updates itself to audity-dj-engine-1.40.0. There's nothing to press and no app update needed.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.44.0.zip",
-      "checksum": "c33bfb197804bf8ea4ffb5351427b9e4"
+      "imageUrl": ""
     },
     {
       "version": "1.43.0",

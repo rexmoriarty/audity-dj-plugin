@@ -40,7 +40,7 @@ The next part is only for AI Hub.
 
 ## AI Hub
 
-AI Hub gives Theo a chat model of his own, on a machine on your network. A program called Audity Hub brings it, his voice and his hearing, and keeps them up to date.
+AI Hub gives Theo a chat model of his own, on a machine on your network. A program called Audity Hub brings it, his voice and his hearing, and keeps them and itself up to date.
 
 **1. Put Audity Hub on that machine.** It can be one of these:
 
@@ -49,14 +49,14 @@ AI Hub gives Theo a chat model of his own, on a machine on your network. A progr
   2. Open Terminal, paste this and press Return:
 
      ```
-     curl -fsSL https://github.com/rexmoriarty/audity-dj-plugin/releases/download/hub-1.5.1/install.sh | bash
+     curl -fsSL https://github.com/rexmoriarty/audity-dj-plugin/releases/download/hub-1.6.0/install.sh | bash
      ```
 
   It needs about 25 GB free the first time. Near the end, Theo says a line and the hub hears it back, so you know it works.
 - **A Linux machine with an NVIDIA card** of about 12 GB, with Docker and the NVIDIA Container Toolkit. In a terminal, paste this:
 
   ```
-  curl -fsSL https://github.com/rexmoriarty/audity-dj-plugin/releases/download/hub-1.5.1/audity-hub-1.5.1-docker.tar.gz | tar -xz && cd audity-hub && docker compose --profile chat up -d --build
+  curl -fsSL https://github.com/rexmoriarty/audity-dj-plugin/releases/download/hub-1.6.0/audity-hub-1.6.0-docker.tar.gz | tar -xz && cd audity-hub && docker compose --profile chat up -d --build
   ```
 
   It brings an Ollama of its own. If the machine has one already, leave out `--profile chat` and put `AUDITY_HUB_OLLAMA=http://host.docker.internal:11434` in a `.env` file in that folder.
@@ -70,8 +70,9 @@ AI Hub gives Theo a chat model of his own, on a machine on your network. A progr
 - Theo's models are in that machine's memory only while someone has the DJ on: his chat model takes about 6 GB, and his voice and hearing about 6 GB more.
 - If that machine is off, Theo says so in Audity. Built-in doesn't take over by itself; you can switch on the plugin's page, once its voice is downloaded.
 - **Built-in's voice on your server isn't used** while AI Hub is on, and isn't held in memory. The plugin's page has **Remove It** beside it, for its room on the disk back.
-- **Audity Hub itself** is updated by running its installer again. The plugin's page says which one is running, and when a newer one is out.
-- **Theo stays up to date.** When there's a newer model or voice, the hub downloads it from this repository's releases, checks every file, and changes over while no one has the DJ on. The plugin's page shows how far along it is, and **Check for Updates** there looks right away. There's nothing to install again. It never touches your other models in Ollama, or Ollama's settings. To turn that off, install it with `AUDITY_HUB_UPDATES=off`.
+- **Audity Hub updates itself** from version 1.6.0 on. When a newer one is out, the hub downloads it from this repository's releases, checks it, and tries it out beside the one that's running. It takes over while no one has the DJ on, and the hub is away for a moment as it does. If the new one doesn't start on that machine, the one before it goes on. The plugin's page says which one is running and how an update is going. A hub from before 1.6.0 needs its installer run once more. So does one in Docker when a new version needs other packages, and the page says when that is.
+- **Theo stays up to date.** When there's a newer model or voice, the hub downloads it from this repository's releases, checks every file, and changes over while no one has the DJ on. The plugin's page shows how far along it is, and **Check for Updates** there looks right away. There's nothing to install again. It never touches your other models in Ollama, or Ollama's settings.
+- **To turn updates off**, for the hub and Theo's models alike, install it with `AUDITY_HUB_UPDATES=off`.
 - **Nothing found?** Check the address, that the machine is on and awake, and that its firewall lets your server reach ports 8000 (Audity Hub) and 11434 (Ollama).
 
 ## Updating and keeping it
@@ -159,9 +160,11 @@ The first is nginx and the second is Caddy, with `audiomuse` standing for AudioM
 
 ## Where the downloads come from
 
-**No Hugging Face account is needed.** The files come from this repository's own releases: [audity-dj-engine-1.40.0](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/audity-dj-engine-1.40.0), the DJ itself; [pocket-tts-1](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/pocket-tts-1), [Pocket TTS](https://github.com/kyutai-labs/pocket-tts)'s English tokenizer by [Kyutai](https://kyutai.org), unchanged, under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); [bank-theo-v4](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/bank-theo-v4), Theo's bank, in two parts, with the voice for names: Pocket TTS's English weights trained further on Theo's voice, and its decoder retrained on his sentences, under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); and [artist-facts-7](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/artist-facts-7), the fact sheet, made from [MusicBrainz](https://musicbrainz.org)'s data under [CC0](https://musicbrainz.org/doc/About/Data_License), with pages on songs, albums and artists shortened and lightly reworded from [Wikipedia](https://en.wikipedia.org)'s articles under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); and [whisper-small-en-1](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/whisper-small-en-1), [Whisper](https://github.com/openai/whisper) small.en by OpenAI, converted for CTranslate2 in 8 bits, under the MIT License.
+**No Hugging Face account is needed.** The files come from this repository's own releases: [audity-dj-engine-1.41.0](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/audity-dj-engine-1.41.0), the DJ itself; [pocket-tts-1](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/pocket-tts-1), [Pocket TTS](https://github.com/kyutai-labs/pocket-tts)'s English tokenizer by [Kyutai](https://kyutai.org), unchanged, under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); [bank-theo-v4](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/bank-theo-v4), Theo's bank, in two parts, with the voice for names: Pocket TTS's English weights trained further on Theo's voice, and its decoder retrained on his sentences, under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/); and [artist-facts-7](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/artist-facts-7), the fact sheet, made from [MusicBrainz](https://musicbrainz.org)'s data under [CC0](https://musicbrainz.org/doc/About/Data_License), with pages on songs, albums and artists shortened and lightly reworded from [Wikipedia](https://en.wikipedia.org)'s articles under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); and [whisper-small-en-1](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/whisper-small-en-1), [Whisper](https://github.com/openai/whisper) small.en by OpenAI, converted for CTranslate2 in 8 bits, under the MIT License.
 
 ## What's new
+
+**Updating from 1.44.0:** the plugin fetches its new engine (414 KB) by itself. If you use AI Hub, run Audity Hub's installer on its machine one last time (the plugin's page has **Show Me How**): from [Audity Hub 1.6.0](https://github.com/rexmoriarty/audity-dj-plugin/releases/tag/hub-1.6.0) on, it updates itself. Built-in is as it was.
 
 **Updating from 1.43.0:** nothing to press. The plugin fetches its new engine (414 KB) by itself. If you use AI Hub, Built-in's voice isn't held in your server's memory any more, and you can take it off the disk with **Remove It** on the plugin's page (about 5 GB).
 
