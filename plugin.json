@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.43.0",
+      "min_core_version": "3.7.0",
+      "changelog": "The Built-in DJ takes far less room: about 7 GB on your server, where it took about 13. Theo's bank is all there, every one of its 256,678 sentences, made again from the original recordings at a third of the size. Names of songs and artists come a third sooner, and he holds about a quarter less memory. Press Update the Voice once: 3.5 GB to download, with Theo talking from the bank he has until it's in, and the old one removed after. It needs about 6 GB free while it does.\n\nAI Hub (preview): Theo knows when to tell you something, and when to just put the music on. His lines are quicker unless he has a story worth the time, and he leaves out what you'd know already, like a band having written its own song. He remembers what he's told you, since the DJ came on and on other days, so he doesn't tell it twice. Missed something? Ask him \"what did you just say?\" or \"what did you tell me about Fleetwood Mac?\". He knows what he's played for you earlier today or yesterday, too. Ask for some of an album, or all of it, and the song he says it starts with is the one that plays; \"play the rest of this album\" goes on from the song after this one. What somebody else did for a song isn't told as the singer's doing, and a story nobody's sure of is told that way. The DJ engine updates itself to audity-dj-engine-1.39.0, and Theo's new model reaches AI Hub's machine by itself while the DJ is off. If AI Hub is on a Mac, run Audity Hub's installer there once more (1.5.1): it puts right requests by voice that got no answer",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.43.0.zip",
+      "checksum": "b4754875590f8c5599cdb950e8679528"
+    },
+    {
       "version": "1.41.1",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo finds more artists in his music encyclopedia. Tchaikovsky, Prokofiev, Rachmaninoff, The Jackson 5, T.I., Nelly and hundreds of others were there but not found by the names most people's music has them under, and a few names led to somebody else. He no longer says the singer wrote a song that somebody else wrote, calls singers by the name they go by when they wrote it themselves, and when he's made something up in every try at a line, that part is left out. Press Update the Voice for the new encyclopedia (about 600 MB to download, 1.6 GB on the server's disk; the old one is removed). From an earlier version, this one update covers 1.41.0's too. The DJ engine updates itself to audity-dj-engine-1.37.1",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.41.1.zip",
-      "checksum": "2c275fc295762f21f7a3f237c1103e13"
+      "imageUrl": ""
     },
     {
       "version": "1.41.0",
