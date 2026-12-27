@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.46.1",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo can no longer be left without a word for the rest of a sitting. When a sentence he was writing broke one of his rules, the DJ stopped the reply by hanging up on Ollama and had him write that sentence again. After about 1 in 60 of those, Ollama (0.40.26) passed his model nothing more until it was loaded anew, and every line after that timed out. It could happen with any of Theo's models, since 1.40.0. The DJ now lets Ollama finish the reply and leaves the rest unused; a line takes a few hundredths of a second longer on average.\n\nBuilt-in is as it was. The DJ engine updates itself to audity-dj-engine-1.42.1.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.46.1.zip",
+      "checksum": "36742675fe9eaa85d3cbeacf539ac1df"
+    },
+    {
       "version": "1.46.0",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo's new model (theo-brain-8) reaches your hub's machine by itself while no DJ is on. Asked for a story, he tells it as his notes have it far more often, and says so when he has none instead of making one up. He repeats himself much less over an evening: a set is no longer brought in the same way each time, and asked again about the same song he tells you something else.\n\nA song's own story is no longer told as another artist's song of the same name: asked about Holiday by Dizzee Rascal, Theo had been handed Madonna's Holiday as well. A real cover still comes with the song it's of. And when you name a time of day (\"something for driving at 6am\"), he can say it back: before, a time written that way had him say nothing.\n\nBuilt-in is as it was. The DJ engine updates itself to audity-dj-engine-1.42.0.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.46.0.zip",
-      "checksum": "f51cf3ab10bb1a31438073308e3fb529"
+      "imageUrl": ""
     },
     {
       "version": "1.45.0",
