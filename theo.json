@@ -5,6 +5,7 @@
   {"release": "theo-brain-5", "manifest": "60dc1795a45d4708d5fc44d49a5cb63c16fe5255029ed94ab898ae45726bbcc1", "asks": 3},
   {"release": "theo-brain-4", "manifest": "98fd7b2c62b4f4a17931536a770c87f64a0508422d214a6bfb062c3e85876e85", "asks": 3},
   {"release": "theo-brain-6", "manifest": "70510256b64441ef3ba3343391d3707cebb630bdd4f203951892cbf06b94242b", "asks": 4},
+  {"release": "theo-brain-8", "manifest": "0c9a3c8ecf4e01a18f6da25da8bd0cabcc9838102cd4a8cb4e7c2e8c2458d240", "asks": 5},
   {"release": "theo-brain-7", "manifest": "676e0933a2cfbb9ee8bb3f94e1a43884edfae587bed380ee4e651bc6b1c87032", "asks": 5},
   {"release": "theo-voice-1", "manifest": "ba94f5e20f89e42e50b1fe7495601afce645a278d69e4794d8d7727d4c81e636", "asks": 1}
 ],
