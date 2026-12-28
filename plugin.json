@@ -9,12 +9,18 @@
   "requirements": [],
   "versions": [
     {
+      "version": "1.47.0",
+      "min_core_version": "3.7.0",
+      "changelog": "AI Hub (preview): Theo knows more, and gets it right more often. His offline encyclopedia now keeps its articles whole (about 340,000 songs, albums and artists, 272,000 before), and he's handed a stretch of one as it was written instead of its best sentences from all over it. Ask for more and he goes on from there; ask for another story and it's another one. Songs are found though their tags are untidy: \"05. Chappell Roan - Good Luck, Babe!\", a letter wrong, the artist and the title the wrong way round.\n\nAsk for one song and then another (\"play Cars and Girls, then Devil Woman\") and the second comes straight after the first. What you asked for is told as yours, whichever set it comes on in: he no longer takes the credit for it, and never speaks of you as \"he\". \"A few times this month\" is said only of what stands out for you.\n\nNames are said as they're said: Juice WRLD, CHVRCHES, INXS, A$AP Rocky, deadmau5. And a song asked for while he's still writing the last line no longer waits on it.\n\nTheo's new model (theo-brain-9) reaches your hub's machine by itself while no DJ is on. What he tells is true to what he knows more often: of 262 questions about music he'd never been taught, 22 in 100 of his answers had something wrong in them by a strict reading, 38 before, and he tells as much as he did. Asked for music you don't have, he no longer says he'll get to it later.\n\nAfter updating, press Download the Update on this plugin's page (Update the Voice, with Built-in) for the new encyclopedia: 0.85 GB to download, 1.9 GB on this server's disk; the old one is removed once it's in, and Theo goes on with it till then.\n\nBuilt-in has the new encyclopedia too; the rest of it is as it was. The DJ engine updates itself to audity-dj-engine-1.43.0.",
+      "imageUrl": "",
+      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.47.0.zip",
+      "checksum": "aa335165105a40ec6da159828450e525"
+    },
+    {
       "version": "1.46.1",
       "min_core_version": "3.7.0",
       "changelog": "AI Hub (preview): Theo can no longer be left without a word for the rest of a sitting. When a sentence he was writing broke one of his rules, the DJ stopped the reply by hanging up on Ollama and had him write that sentence again. After about 1 in 60 of those, Ollama (0.40.26) passed his model nothing more until it was loaded anew, and every line after that timed out. It could happen with any of Theo's models, since 1.40.0. The DJ now lets Ollama finish the reply and leaves the rest unused; a line takes a few hundredths of a second longer on average.\n\nBuilt-in is as it was. The DJ engine updates itself to audity-dj-engine-1.42.1.",
-      "imageUrl": "",
-      "sourceUrl": "https://raw.githubusercontent.com/rexmoriarty/audity-dj-plugin/main/audity_dj-1.46.1.zip",
-      "checksum": "36742675fe9eaa85d3cbeacf539ac1df"
+      "imageUrl": ""
     },
     {
       "version": "1.46.0",
